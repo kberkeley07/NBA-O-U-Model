@@ -270,6 +270,7 @@
     "units": 0.885
   },
   "401909331|v1": {
+    "actual": 223.0,
     "away": "Memphis Grizzlies",
     "book": "FanDuel",
     "date": "2026-11-28T01:30Z",
@@ -281,12 +282,13 @@
     "paper_only": true,
     "price": -112.0,
     "projection": 225.1,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-11-27T21:19:30.132618+00:00",
-    "units": null
+    "units": 0.8929
   },
   "401909334|v1": {
+    "actual": 227.0,
     "away": "Denver Nuggets",
     "book": "DraftKings",
     "date": "2026-11-28T02:30Z",
@@ -298,12 +300,13 @@
     "paper_only": true,
     "price": -108.0,
     "projection": 222.3,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-11-26T21:35:06.937737+00:00",
-    "units": null
+    "units": 0.9259
   },
   "401909334|v2": {
+    "actual": 227.0,
     "away": "Denver Nuggets",
     "book": "DraftKings",
     "date": "2026-11-28T02:30Z",
@@ -315,12 +318,13 @@
     "paper_only": true,
     "price": -108.0,
     "projection": 222.0,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-11-26T21:35:06.937737+00:00",
-    "units": null
+    "units": 0.9259
   },
   "401909336|v1": {
+    "actual": 210.0,
     "away": "Golden State Warriors",
     "book": "MyBookie.ag",
     "date": "2026-11-28T02:30Z",
@@ -332,12 +336,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 225.2,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-11-27T21:19:30.132618+00:00",
-    "units": null
+    "units": -1
   },
   "401909336|v2": {
+    "actual": 210.0,
     "away": "Golden State Warriors",
     "book": "MyBookie.ag",
     "date": "2026-11-28T02:30Z",
@@ -349,10 +354,10 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 225.2,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-11-27T21:19:30.132618+00:00",
-    "units": null
+    "units": -1
   },
   "401909968|v1": {
     "actual": 191.0,
@@ -924,6 +929,40 @@
     "result": "pending",
     "side": "UNDER",
     "timestamp": "2026-11-28T03:33:34.157778+00:00",
+    "units": null
+  },
+  "401910050|v1": {
+    "away": "Philadelphia 76ers",
+    "book": "Bovada",
+    "date": "2026-11-29T01:30Z",
+    "edge": 6.73,
+    "event_id": "401910050",
+    "home": "Houston Rockets",
+    "line": 220.0,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 226.7,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-11-28T20:07:26.426007+00:00",
+    "units": null
+  },
+  "401910050|v2": {
+    "away": "Philadelphia 76ers",
+    "book": "Bovada",
+    "date": "2026-11-29T01:30Z",
+    "edge": 8.4,
+    "event_id": "401910050",
+    "home": "Houston Rockets",
+    "line": 220.0,
+    "model": "v2",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 228.4,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-11-28T20:07:26.426007+00:00",
     "units": null
   }
 }
