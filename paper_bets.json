@@ -864,6 +864,7 @@
     "units": -1
   },
   "401910047|v1": {
+    "actual": 234.0,
     "away": "Brooklyn Nets",
     "book": "FanDuel",
     "date": "2026-11-28T23:00Z",
@@ -875,12 +876,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 219.8,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-11-28T03:33:34.157778+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910047|v2": {
+    "actual": 234.0,
     "away": "Brooklyn Nets",
     "book": "FanDuel",
     "date": "2026-11-28T23:00Z",
@@ -892,10 +894,10 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 219.2,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-11-28T03:33:34.157778+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910048|v1": {
     "away": "Indiana Pacers",
@@ -963,6 +965,74 @@
     "result": "pending",
     "side": "OVER",
     "timestamp": "2026-11-28T20:07:26.426007+00:00",
+    "units": null
+  },
+  "401910055|v1": {
+    "away": "Orlando Magic",
+    "book": "DraftKings",
+    "date": "2026-11-29T23:00Z",
+    "edge": 7.34,
+    "event_id": "401910055",
+    "home": "Detroit Pistons",
+    "line": 208.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 215.8,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-11-29T02:40:06.556311+00:00",
+    "units": null
+  },
+  "401910055|v2": {
+    "away": "Orlando Magic",
+    "book": "DraftKings",
+    "date": "2026-11-29T23:00Z",
+    "edge": 6.0,
+    "event_id": "401910055",
+    "home": "Detroit Pistons",
+    "line": 208.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 214.5,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-11-29T02:40:06.556311+00:00",
+    "units": null
+  },
+  "401910059|v1": {
+    "away": "Los Angeles Clippers",
+    "book": "LowVig.ag",
+    "date": "2026-11-30T01:30Z",
+    "edge": 7.57,
+    "event_id": "401910059",
+    "home": "Golden State Warriors",
+    "line": 216.0,
+    "model": "v1",
+    "paper_only": true,
+    "price": -107.0,
+    "projection": 223.6,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-11-29T02:40:06.556311+00:00",
+    "units": null
+  },
+  "401910059|v2": {
+    "away": "Los Angeles Clippers",
+    "book": "LowVig.ag",
+    "date": "2026-11-30T01:30Z",
+    "edge": 7.7,
+    "event_id": "401910059",
+    "home": "Golden State Warriors",
+    "line": 216.0,
+    "model": "v2",
+    "paper_only": true,
+    "price": -107.0,
+    "projection": 223.7,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-11-29T02:40:06.556311+00:00",
     "units": null
   }
 }

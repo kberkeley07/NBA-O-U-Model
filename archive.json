@@ -7304,5 +7304,57 @@
     "id": "401910045",
     "period": 4,
     "status": "final"
+  },
+  "401910046": {
+    "away": "Orlando Magic",
+    "away_box": {
+      "fga": 84.0,
+      "fta": 16.0,
+      "orb": 10.0,
+      "poss": 92.04,
+      "tov": 11.0
+    },
+    "away_score": 116.0,
+    "away_team_id": "19",
+    "date": "2026-11-28T22:00Z",
+    "home": "Washington Wizards",
+    "home_box": {
+      "fga": 79.0,
+      "fta": 28.0,
+      "orb": 8.0,
+      "poss": 92.32,
+      "tov": 9.0
+    },
+    "home_score": 91.0,
+    "home_team_id": "27",
+    "id": "401910046",
+    "period": 4,
+    "status": "final"
+  },
+  "401910047": {
+    "away": "Brooklyn Nets",
+    "away_box": {
+      "fga": 80.0,
+      "fta": 22.0,
+      "orb": 10.0,
+      "poss": 95.68,
+      "tov": 16.0
+    },
+    "away_score": 118.0,
+    "away_team_id": "17",
+    "date": "2026-11-28T23:00Z",
+    "home": "Charlotte Hornets",
+    "home_box": {
+      "fga": 84.0,
+      "fta": 30.0,
+      "orb": 12.0,
+      "poss": 96.2,
+      "tov": 11.0
+    },
+    "home_score": 116.0,
+    "home_team_id": "30",
+    "id": "401910047",
+    "period": 4,
+    "status": "final"
   }
 }
