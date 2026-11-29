@@ -900,6 +900,7 @@
     "units": 0.9091
   },
   "401910048|v1": {
+    "actual": 215.0,
     "away": "Indiana Pacers",
     "book": "FanDuel",
     "date": "2026-11-29T01:00Z",
@@ -911,12 +912,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 230.4,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-11-28T03:33:34.157778+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910048|v2": {
+    "actual": 215.0,
     "away": "Indiana Pacers",
     "book": "FanDuel",
     "date": "2026-11-29T01:00Z",
@@ -928,12 +930,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 230.4,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-11-28T03:33:34.157778+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910050|v1": {
+    "actual": 224.0,
     "away": "Philadelphia 76ers",
     "book": "Bovada",
     "date": "2026-11-29T01:30Z",
@@ -945,12 +948,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 226.7,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-11-28T20:07:26.426007+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910050|v2": {
+    "actual": 224.0,
     "away": "Philadelphia 76ers",
     "book": "Bovada",
     "date": "2026-11-29T01:30Z",
@@ -962,10 +966,10 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 228.4,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-11-28T20:07:26.426007+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910055|v1": {
     "away": "Orlando Magic",

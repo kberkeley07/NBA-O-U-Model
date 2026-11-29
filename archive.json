@@ -7356,5 +7356,83 @@
     "id": "401910047",
     "period": 4,
     "status": "final"
+  },
+  "401910048": {
+    "away": "Indiana Pacers",
+    "away_box": {
+      "fga": 87.0,
+      "fta": 24.0,
+      "orb": 12.0,
+      "poss": 96.56,
+      "tov": 11.0
+    },
+    "away_score": 107.0,
+    "away_team_id": "11",
+    "date": "2026-11-29T01:00Z",
+    "home": "Chicago Bulls",
+    "home_box": {
+      "fga": 83.0,
+      "fta": 22.0,
+      "orb": 8.0,
+      "poss": 97.68,
+      "tov": 13.0
+    },
+    "home_score": 108.0,
+    "home_team_id": "4",
+    "id": "401910048",
+    "period": 4,
+    "status": "final"
+  },
+  "401910049": {
+    "away": "Oklahoma City Thunder",
+    "away_box": {
+      "fga": 98.0,
+      "fta": 9.0,
+      "orb": 13.0,
+      "poss": 98.96,
+      "tov": 10.0
+    },
+    "away_score": 111.0,
+    "away_team_id": "25",
+    "date": "2026-11-29T01:00Z",
+    "home": "Milwaukee Bucks",
+    "home_box": {
+      "fga": 87.0,
+      "fta": 27.0,
+      "orb": 15.0,
+      "poss": 95.88,
+      "tov": 12.0
+    },
+    "home_score": 119.0,
+    "home_team_id": "15",
+    "id": "401910049",
+    "period": 4,
+    "status": "final"
+  },
+  "401910050": {
+    "away": "Philadelphia 76ers",
+    "away_box": {
+      "fga": 88.0,
+      "fta": 11.0,
+      "orb": 8.0,
+      "poss": 95.84,
+      "tov": 11.0
+    },
+    "away_score": 93.0,
+    "away_team_id": "20",
+    "date": "2026-11-29T01:30Z",
+    "home": "Houston Rockets",
+    "home_box": {
+      "fga": 86.0,
+      "fta": 13.0,
+      "orb": 6.0,
+      "poss": 92.72,
+      "tov": 7.0
+    },
+    "home_score": 131.0,
+    "home_team_id": "10",
+    "id": "401910050",
+    "period": 4,
+    "status": "final"
   }
 }
