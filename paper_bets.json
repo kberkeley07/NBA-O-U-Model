@@ -972,6 +972,7 @@
     "units": 0.9091
   },
   "401910055|v1": {
+    "actual": 209.0,
     "away": "Orlando Magic",
     "book": "DraftKings",
     "date": "2026-11-29T23:00Z",
@@ -983,12 +984,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 215.8,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-11-29T02:40:06.556311+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910055|v2": {
+    "actual": 209.0,
     "away": "Orlando Magic",
     "book": "DraftKings",
     "date": "2026-11-29T23:00Z",
@@ -1000,10 +1002,10 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 214.5,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-11-29T02:40:06.556311+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910059|v1": {
     "away": "Los Angeles Clippers",

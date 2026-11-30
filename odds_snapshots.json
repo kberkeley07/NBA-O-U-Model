@@ -8542,5 +8542,17 @@
     "offers": 9,
     "over_price": -112.0,
     "under_price": -108.0
+  },
+  {
+    "away": "Oklahoma City Thunder",
+    "book": "DraftKings",
+    "captured_at": "2026-11-30T02:58:51.931299+00:00",
+    "commence_time": "2026-12-01T00:30Z",
+    "event_id": "401910063",
+    "home": "Brooklyn Nets",
+    "line": 225.5,
+    "offers": 5,
+    "over_price": -110.0,
+    "under_price": -110.0
   }
 ]
