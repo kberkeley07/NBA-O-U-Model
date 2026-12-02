@@ -1044,6 +1044,7 @@
     "units": -1
   },
   "401910068|v1": {
+    "actual": 231.0,
     "away": "Indiana Pacers",
     "book": "FanDuel",
     "date": "2026-12-02T00:00Z",
@@ -1055,12 +1056,13 @@
     "paper_only": true,
     "price": -112.0,
     "projection": 229.7,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-01T02:10:13.406672+00:00",
-    "units": null
+    "units": 0.8929
   },
   "401910068|v2": {
+    "actual": 231.0,
     "away": "Indiana Pacers",
     "book": "FanDuel",
     "date": "2026-12-02T00:00Z",
@@ -1072,12 +1074,13 @@
     "paper_only": true,
     "price": -112.0,
     "projection": 230.8,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-01T02:10:13.406672+00:00",
-    "units": null
+    "units": 0.8929
   },
   "401910072|v1": {
+    "actual": 233.0,
     "away": "Toronto Raptors",
     "book": "FanDuel",
     "date": "2026-12-02T01:30Z",
@@ -1089,12 +1092,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 225.1,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-01T10:13:33.260771+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910072|v2": {
+    "actual": 233.0,
     "away": "Toronto Raptors",
     "book": "FanDuel",
     "date": "2026-12-02T01:30Z",
@@ -1106,12 +1110,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 226.9,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-01T10:13:33.260771+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910075|v1": {
+    "actual": 224.0,
     "away": "Utah Jazz",
     "book": "FanDuel",
     "date": "2026-12-02T03:00Z",
@@ -1123,9 +1128,60 @@
     "paper_only": true,
     "price": -114.0,
     "projection": 221.2,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-01T02:10:13.406672+00:00",
+    "units": 0.8772
+  },
+  "401910078|v1": {
+    "away": "Charlotte Hornets",
+    "book": "MyBookie.ag",
+    "date": "2026-12-03T00:30Z",
+    "edge": 6.87,
+    "event_id": "401910078",
+    "home": "Boston Celtics",
+    "line": 207.0,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 213.9,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-02T10:55:57.358507+00:00",
+    "units": null
+  },
+  "401910088|v1": {
+    "away": "Toronto Raptors",
+    "book": "MyBookie.ag",
+    "date": "2026-12-03T01:00Z",
+    "edge": 8.69,
+    "event_id": "401910088",
+    "home": "San Antonio Spurs",
+    "line": 216.0,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 224.7,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-02T10:55:57.358507+00:00",
+    "units": null
+  },
+  "401910088|v2": {
+    "away": "Toronto Raptors",
+    "book": "MyBookie.ag",
+    "date": "2026-12-03T01:00Z",
+    "edge": 9.0,
+    "event_id": "401910088",
+    "home": "San Antonio Spurs",
+    "line": 216.0,
+    "model": "v2",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 225.0,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-02T10:55:57.358507+00:00",
     "units": null
   }
 }
