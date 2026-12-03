@@ -1,450 +1,28 @@
 {
   "games": [
     {
-      "away": "Memphis Grizzlies",
-      "away_score": null,
-      "date": "2026-12-03T00:00Z",
-      "home": "Detroit Pistons",
-      "home_score": null,
-      "id": "401910076",
-      "market": {
-        "book": "LowVig.ag",
-        "consensus_line": 216.0,
-        "line": 216.0,
-        "offers": 9,
-        "over_price": -107.0,
-        "under_price": -107.0
-      },
-      "prediction": {
-        "away_games": 21,
-        "edge": 3.9,
-        "home_games": 19,
-        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
-        "original": {
-          "away_points": 110.26,
-          "edge": 4.62,
-          "home_points": 110.36,
-          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
-          "pace": 99.41,
-          "preview": false,
-          "preview_direction": null,
-          "total": 220.6,
-          "watch": null
-        },
-        "pace": 99.4,
-        "preview": false,
-        "preview_direction": null,
-        "total": 219.9,
-        "watch": null
-      },
-      "status": "scheduled"
-    },
-    {
-      "away": "Denver Nuggets",
-      "away_score": null,
-      "date": "2026-12-03T00:00Z",
-      "home": "Philadelphia 76ers",
-      "home_score": null,
-      "id": "401910077",
-      "market": {
-        "book": "MyBookie.ag",
-        "consensus_line": 227.5,
-        "line": 227.5,
-        "offers": 9,
-        "over_price": -110.0,
-        "under_price": -110.0
-      },
-      "prediction": {
-        "away_games": 17,
-        "edge": -2.8,
-        "home_games": 22,
-        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
-        "original": {
-          "away_points": 111.39,
-          "edge": -3.32,
-          "home_points": 112.79,
-          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
-          "pace": 99.64,
-          "preview": false,
-          "preview_direction": null,
-          "total": 224.2,
-          "watch": null
-        },
-        "pace": 99.6,
-        "preview": false,
-        "preview_direction": null,
-        "total": 224.7,
-        "watch": null
-      },
-      "status": "scheduled"
-    },
-    {
-      "away": "Charlotte Hornets",
-      "away_score": null,
-      "date": "2026-12-03T00:30Z",
-      "home": "Boston Celtics",
-      "home_score": null,
-      "id": "401910078",
-      "market": {
-        "book": "FanDuel",
-        "consensus_line": 205.5,
-        "line": 205.5,
-        "offers": 9,
-        "over_price": -110.0,
-        "under_price": -110.0
-      },
-      "prediction": {
-        "away_games": 18,
-        "edge": 6.3,
-        "home_games": 20,
-        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
-        "original": {
-          "away_points": 102.64,
-          "edge": 8.37,
-          "home_points": 111.23,
-          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
-          "pace": 97.8,
-          "preview": false,
-          "preview_direction": null,
-          "total": 213.9,
-          "watch": "OVER"
-        },
-        "pace": 97.8,
-        "preview": false,
-        "preview_direction": null,
-        "total": 211.8,
-        "watch": "OVER"
-      },
-      "status": "scheduled"
-    },
-    {
-      "away": "Orlando Magic",
-      "away_score": null,
-      "date": "2026-12-03T01:00Z",
-      "home": "Dallas Mavericks",
-      "home_score": null,
-      "id": "401910079",
-      "market": {
-        "book": "FanDuel",
-        "consensus_line": 218.5,
-        "line": 218.5,
-        "offers": 9,
-        "over_price": -110.0,
-        "under_price": -110.0
-      },
-      "prediction": {
-        "away_games": 18,
-        "edge": 1.3,
-        "home_games": 20,
-        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
-        "original": {
-          "away_points": 109.73,
-          "edge": 1.86,
-          "home_points": 110.63,
-          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
-          "pace": 99.13,
-          "preview": false,
-          "preview_direction": null,
-          "total": 220.4,
-          "watch": null
-        },
-        "pace": 99.1,
-        "preview": false,
-        "preview_direction": null,
-        "total": 219.8,
-        "watch": null
-      },
-      "status": "scheduled"
-    },
-    {
-      "away": "New York Knicks",
-      "away_score": null,
-      "date": "2026-12-03T01:00Z",
-      "home": "Milwaukee Bucks",
-      "home_score": null,
-      "id": "401910080",
-      "market": {
-        "book": "MyBookie.ag",
-        "consensus_line": 220.5,
-        "line": 220.5,
-        "offers": 9,
-        "over_price": -110.0,
-        "under_price": -110.0
-      },
-      "prediction": {
-        "away_games": 20,
-        "edge": 1.5,
-        "home_games": 22,
-        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
-        "original": {
-          "away_points": 113.9,
-          "edge": 1.47,
-          "home_points": 108.08,
-          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
-          "pace": 99.27,
-          "preview": false,
-          "preview_direction": null,
-          "total": 222.0,
-          "watch": null
-        },
-        "pace": 99.3,
-        "preview": false,
-        "preview_direction": null,
-        "total": 222.0,
-        "watch": null
-      },
-      "status": "scheduled"
-    },
-    {
-      "away": "Los Angeles Lakers",
-      "away_score": null,
-      "date": "2026-12-03T01:00Z",
-      "home": "New Orleans Pelicans",
-      "home_score": null,
-      "id": "401910081",
-      "market": {
-        "book": "Bovada",
-        "consensus_line": 229.0,
-        "line": 229.0,
-        "offers": 9,
-        "over_price": -110.0,
-        "under_price": -110.0
-      },
-      "prediction": {
-        "away_games": 20,
-        "edge": 0.1,
-        "home_games": 18,
-        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
-        "original": {
-          "away_points": 117.88,
-          "edge": -0.73,
-          "home_points": 110.39,
-          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
-          "pace": 101.11,
-          "preview": false,
-          "preview_direction": null,
-          "total": 228.3,
-          "watch": null
-        },
-        "pace": 101.1,
-        "preview": false,
-        "preview_direction": null,
-        "total": 229.1,
-        "watch": null
-      },
-      "status": "scheduled"
-    },
-    {
-      "away": "Brooklyn Nets",
-      "away_score": null,
-      "date": "2026-12-03T01:00Z",
-      "home": "Oklahoma City Thunder",
-      "home_score": null,
-      "id": "401910082",
-      "market": {
-        "book": "FanDuel",
-        "consensus_line": 222.5,
-        "line": 222.5,
-        "offers": 9,
-        "over_price": -110.0,
-        "under_price": -110.0
-      },
-      "prediction": {
-        "away_games": 19,
-        "edge": 3.4,
-        "home_games": 21,
-        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
-        "original": {
-          "away_points": 109.97,
-          "edge": 2.9,
-          "home_points": 115.43,
-          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
-          "pace": 100.14,
-          "preview": false,
-          "preview_direction": null,
-          "total": 225.4,
-          "watch": null
-        },
-        "pace": 100.1,
-        "preview": false,
-        "preview_direction": null,
-        "total": 225.9,
-        "watch": null
-      },
-      "status": "scheduled"
-    },
-    {
-      "away": "Indiana Pacers",
-      "away_score": null,
-      "date": "2026-12-03T01:00Z",
-      "home": "Atlanta Hawks",
-      "home_score": null,
-      "id": "401910085",
-      "market": {
-        "book": "MyBookie.ag",
-        "consensus_line": 226.0,
-        "line": 226.0,
-        "offers": 9,
-        "over_price": -110.0,
-        "under_price": -110.0
-      },
-      "prediction": {
-        "away_games": 21,
-        "edge": -1.2,
-        "home_games": 19,
-        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
-        "original": {
-          "away_points": 111.61,
-          "edge": 0.12,
-          "home_points": 114.51,
-          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
-          "pace": 102.51,
-          "preview": false,
-          "preview_direction": null,
-          "total": 226.1,
-          "watch": null
-        },
-        "pace": 102.5,
-        "preview": false,
-        "preview_direction": null,
-        "total": 224.8,
-        "watch": null
-      },
-      "status": "scheduled"
-    },
-    {
-      "away": "Toronto Raptors",
-      "away_score": null,
-      "date": "2026-12-03T01:00Z",
-      "home": "San Antonio Spurs",
-      "home_score": null,
-      "id": "401910088",
-      "market": {
-        "book": "FanDuel",
-        "consensus_line": 215.5,
-        "line": 215.5,
-        "offers": 9,
-        "over_price": -110.0,
-        "under_price": -110.0
-      },
-      "prediction": {
-        "away_games": 19,
-        "edge": 9.5,
-        "home_games": 21,
-        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
-        "original": {
-          "away_points": 110.22,
-          "edge": 9.19,
-          "home_points": 114.47,
-          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
-          "pace": 100.03,
-          "preview": false,
-          "preview_direction": null,
-          "total": 224.7,
-          "watch": "OVER"
-        },
-        "pace": 100.0,
-        "preview": false,
-        "preview_direction": null,
-        "total": 225.0,
-        "watch": "OVER"
-      },
-      "status": "scheduled"
-    },
-    {
-      "away": "Sacramento Kings",
-      "away_score": null,
-      "date": "2026-12-03T02:00Z",
-      "home": "Phoenix Suns",
-      "home_score": null,
-      "id": "401910083",
-      "market": {
-        "book": "FanDuel",
-        "consensus_line": 221.5,
-        "line": 221.5,
-        "offers": 9,
-        "over_price": -110.0,
-        "under_price": -110.0
-      },
-      "prediction": {
-        "away_games": 20,
-        "edge": 4.6,
-        "home_games": 19,
-        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
-        "original": {
-          "away_points": 109.77,
-          "edge": 3.88,
-          "home_points": 115.61,
-          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
-          "pace": 99.97,
-          "preview": false,
-          "preview_direction": null,
-          "total": 225.4,
-          "watch": null
-        },
-        "pace": 100.0,
-        "preview": false,
-        "preview_direction": null,
-        "total": 226.1,
-        "watch": null
-      },
-      "status": "scheduled"
-    },
-    {
-      "away": "Minnesota Timberwolves",
-      "away_score": null,
-      "date": "2026-12-03T03:30Z",
-      "home": "Los Angeles Clippers",
-      "home_score": null,
-      "id": "401910084",
-      "market": {
-        "book": "MyBookie.ag",
-        "consensus_line": 214.0,
-        "line": 214.0,
-        "offers": 9,
-        "over_price": -110.0,
-        "under_price": -110.0
-      },
-      "prediction": {
-        "away_games": 21,
-        "edge": 5.4,
-        "home_games": 19,
-        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
-        "original": {
-          "away_points": 114.68,
-          "edge": 7.12,
-          "home_points": 106.44,
-          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
-          "pace": 100.5,
-          "preview": false,
-          "preview_direction": null,
-          "total": 221.1,
-          "watch": "OVER"
-        },
-        "pace": 100.5,
-        "preview": false,
-        "preview_direction": null,
-        "total": 219.4,
-        "watch": null
-      },
-      "status": "scheduled"
-    },
-    {
       "away": "Washington Wizards",
       "away_score": null,
       "date": "2026-12-04T00:30Z",
       "home": "Miami Heat",
       "home_score": null,
       "id": "401910086",
-      "market": null,
+      "market": {
+        "book": "FanDuel",
+        "consensus_line": 231.5,
+        "line": 231.5,
+        "offers": 9,
+        "over_price": -108.0,
+        "under_price": -112.0
+      },
       "prediction": {
         "away_games": 20,
-        "edge": null,
+        "edge": -1.3,
         "home_games": 19,
         "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
         "original": {
           "away_points": 113.15,
-          "edge": null,
+          "edge": -2.39,
           "home_points": 115.96,
           "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
           "pace": 101.17,
@@ -468,15 +46,22 @@
       "home": "Chicago Bulls",
       "home_score": null,
       "id": "401910087",
-      "market": null,
+      "market": {
+        "book": "MyBookie.ag",
+        "consensus_line": 237.0,
+        "line": 237.0,
+        "offers": 9,
+        "over_price": -110.0,
+        "under_price": -110.0
+      },
       "prediction": {
         "away_games": 20,
-        "edge": null,
+        "edge": -0.7,
         "home_games": 18,
         "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
         "original": {
           "away_points": 118.27,
-          "edge": null,
+          "edge": -2.75,
           "home_points": 115.98,
           "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
           "pace": 102.47,
@@ -500,15 +85,22 @@
       "home": "Portland Trail Blazers",
       "home_score": null,
       "id": "401910089",
-      "market": null,
+      "market": {
+        "book": "MyBookie.ag",
+        "consensus_line": 225.0,
+        "line": 225.0,
+        "offers": 9,
+        "over_price": -110.0,
+        "under_price": -110.0
+      },
       "prediction": {
         "away_games": 20,
-        "edge": null,
+        "edge": -2.2,
         "home_games": 21,
         "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
         "original": {
           "away_points": 109.25,
-          "edge": null,
+          "edge": -1.22,
           "home_points": 114.53,
           "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
           "pace": 101.0,
@@ -524,9 +116,87 @@
         "watch": null
       },
       "status": "scheduled"
+    },
+    {
+      "away": "Philadelphia 76ers",
+      "away_score": null,
+      "date": "2026-12-05T00:00Z",
+      "home": "Atlanta Hawks",
+      "home_score": null,
+      "id": "401909450",
+      "market": {
+        "book": "LowVig.ag",
+        "consensus_line": 227.0,
+        "line": 227.0,
+        "offers": 7,
+        "over_price": -107.0,
+        "under_price": -107.0
+      },
+      "prediction": {
+        "away_games": 23,
+        "edge": -1.0,
+        "home_games": 20,
+        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
+        "original": {
+          "away_points": 113.27,
+          "edge": -0.4,
+          "home_points": 113.32,
+          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
+          "pace": 101.97,
+          "preview": false,
+          "preview_direction": null,
+          "total": 226.6,
+          "watch": null
+        },
+        "pace": 102.0,
+        "preview": false,
+        "preview_direction": null,
+        "total": 226.0,
+        "watch": null
+      },
+      "status": "scheduled"
+    },
+    {
+      "away": "San Antonio Spurs",
+      "away_score": null,
+      "date": "2026-12-05T02:30Z",
+      "home": "Dallas Mavericks",
+      "home_score": null,
+      "id": "401909451",
+      "market": {
+        "book": "FanDuel",
+        "consensus_line": 222.5,
+        "line": 222.5,
+        "offers": 7,
+        "over_price": -110.0,
+        "under_price": -110.0
+      },
+      "prediction": {
+        "away_games": 22,
+        "edge": 1.0,
+        "home_games": 21,
+        "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
+        "original": {
+          "away_points": 114.49,
+          "edge": 1.5,
+          "home_points": 109.51,
+          "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
+          "pace": 100.63,
+          "preview": false,
+          "preview_direction": null,
+          "total": 224.0,
+          "watch": null
+        },
+        "pace": 100.6,
+        "preview": false,
+        "preview_direction": null,
+        "total": 223.5,
+        "watch": null
+      },
+      "status": "scheduled"
     }
   ],
-  "generated_at": "2026-12-02T17:02:14.598427+00:00",
+  "generated_at": "2026-12-03T15:05:19.090162+00:00",
   "notes": [
     "V1 exactly reproduces the original Excel arithmetic using 2026–27 derived pace/ratings; inputs are approximate, not the old workbook values.",
     "Historical Excel workbook reports 40–28, +8.1128u but does not prove predictions were frozen at tipoff.",
@@ -539,6 +209,7 @@
   ],
   "paper_bets": [
     {
+      "actual": 246.0,
       "away": "Minnesota Timberwolves",
       "book": "MyBookie.ag",
       "date": "2026-12-03T03:30Z",
@@ -550,12 +221,13 @@
       "paper_only": true,
       "price": -110.0,
       "projection": 221.1,
-      "result": "pending",
+      "result": "win",
       "side": "OVER",
       "timestamp": "2026-12-02T17:02:14.598427+00:00",
-      "units": null
+      "units": 0.9091
     },
     {
+      "actual": 229.0,
       "away": "Toronto Raptors",
       "book": "MyBookie.ag",
       "date": "2026-12-03T01:00Z",
@@ -567,12 +239,13 @@
       "paper_only": true,
       "price": -110.0,
       "projection": 224.7,
-      "result": "pending",
+      "result": "win",
       "side": "OVER",
       "timestamp": "2026-12-02T10:55:57.358507+00:00",
-      "units": null
+      "units": 0.9091
     },
     {
+      "actual": 229.0,
       "away": "Toronto Raptors",
       "book": "MyBookie.ag",
       "date": "2026-12-03T01:00Z",
@@ -584,12 +257,13 @@
       "paper_only": true,
       "price": -110.0,
       "projection": 225.0,
-      "result": "pending",
+      "result": "win",
       "side": "OVER",
       "timestamp": "2026-12-02T10:55:57.358507+00:00",
-      "units": null
+      "units": 0.9091
     },
     {
+      "actual": 204.0,
       "away": "Charlotte Hornets",
       "book": "MyBookie.ag",
       "date": "2026-12-03T00:30Z",
@@ -601,12 +275,13 @@
       "paper_only": true,
       "price": -110.0,
       "projection": 213.9,
-      "result": "pending",
+      "result": "loss",
       "side": "OVER",
       "timestamp": "2026-12-02T10:55:57.358507+00:00",
-      "units": null
+      "units": -1
     },
     {
+      "actual": 204.0,
       "away": "Charlotte Hornets",
       "book": "FanDuel",
       "date": "2026-12-03T00:30Z",
@@ -618,10 +293,10 @@
       "paper_only": true,
       "price": -110.0,
       "projection": 211.8,
-      "result": "pending",
+      "result": "loss",
       "side": "OVER",
       "timestamp": "2026-12-02T17:02:14.598427+00:00",
-      "units": null
+      "units": -1
     },
     {
       "actual": 224.0,
@@ -1759,26 +1434,26 @@
     }
   ],
   "performance": {
-    "losses": 14,
-    "pending": 2,
+    "losses": 15,
+    "pending": 0,
     "pushes": 0,
-    "units": 0.61,
-    "wins": 16
+    "units": 0.52,
+    "wins": 17
   },
   "performance_by_model": {
     "v1": {
-      "losses": 13,
-      "pending": 3,
+      "losses": 14,
+      "pending": 0,
       "pushes": 0,
-      "units": 5.28,
-      "wins": 20
+      "units": 6.1,
+      "wins": 22
     },
     "v2": {
-      "losses": 14,
-      "pending": 2,
+      "losses": 15,
+      "pending": 0,
       "pushes": 0,
-      "units": 0.61,
-      "wins": 16
+      "units": 0.52,
+      "wins": 17
     }
   },
   "season": "2026–27",
@@ -1791,45 +1466,45 @@
     "watch_edge": 5.5
   },
   "source_status": {
-    "games_archived": 311,
+    "games_archived": 322,
     "injuries_integrated": false,
     "odds_configured": true,
-    "odds_credits_remaining": "496",
-    "odds_events_available": 15,
-    "odds_snapshots_saved": 751,
+    "odds_credits_remaining": "495",
+    "odds_events_available": 7,
+    "odds_snapshots_saved": 756,
     "teams_ready": 30,
     "teams_with_stats": 30
   },
   "teams": [
     {
-      "drtg": 107.78,
-      "games": 19,
-      "ortg": 110.99,
-      "pace": 103.66,
+      "drtg": 108.83,
+      "games": 20,
+      "ortg": 111.08,
+      "pace": 103.75,
       "ready": true,
       "team": "Atlanta Hawks"
     },
     {
-      "drtg": 105.34,
-      "games": 20,
-      "ortg": 112.6,
-      "pace": 98.26,
+      "drtg": 105.18,
+      "games": 21,
+      "ortg": 112.48,
+      "pace": 98.14,
       "ready": true,
       "team": "Boston Celtics"
     },
     {
-      "drtg": 118.47,
-      "games": 19,
-      "ortg": 109.7,
-      "pace": 99.69,
+      "drtg": 118.16,
+      "games": 20,
+      "ortg": 110.01,
+      "pace": 99.86,
       "ready": true,
       "team": "Brooklyn Nets"
     },
     {
-      "drtg": 114.87,
-      "games": 18,
-      "ortg": 104.57,
-      "pace": 97.33,
+      "drtg": 114.61,
+      "games": 19,
+      "ortg": 104.43,
+      "pace": 97.32,
       "ready": true,
       "team": "Charlotte Hornets"
     },
@@ -1850,26 +1525,26 @@
       "team": "Cleveland Cavaliers"
     },
     {
-      "drtg": 111.33,
-      "games": 20,
-      "ortg": 111.38,
-      "pace": 100.78,
+      "drtg": 111.0,
+      "games": 21,
+      "ortg": 110.81,
+      "pace": 100.6,
       "ready": true,
       "team": "Dallas Mavericks"
     },
     {
-      "drtg": 113.2,
-      "games": 17,
-      "ortg": 112.0,
-      "pace": 99.16,
+      "drtg": 113.41,
+      "games": 18,
+      "ortg": 111.46,
+      "pace": 99.24,
       "ready": true,
       "team": "Denver Nuggets"
     },
     {
-      "drtg": 105.72,
-      "games": 19,
-      "ortg": 112.55,
-      "pace": 98.21,
+      "drtg": 105.14,
+      "games": 20,
+      "ortg": 111.98,
+      "pace": 98.09,
       "ready": true,
       "team": "Detroit Pistons"
     },
@@ -1890,34 +1565,34 @@
       "team": "Houston Rockets"
     },
     {
-      "drtg": 112.42,
-      "games": 21,
-      "ortg": 109.98,
-      "pace": 101.36,
+      "drtg": 112.44,
+      "games": 22,
+      "ortg": 110.85,
+      "pace": 101.2,
       "ready": true,
       "team": "Indiana Pacers"
     },
     {
-      "drtg": 114.54,
-      "games": 19,
-      "ortg": 109.03,
-      "pace": 99.59,
+      "drtg": 114.8,
+      "games": 20,
+      "ortg": 109.5,
+      "pace": 99.77,
       "ready": true,
       "team": "Los Angeles Clippers"
     },
     {
-      "drtg": 109.83,
-      "games": 20,
-      "ortg": 116.59,
-      "pace": 100.14,
+      "drtg": 110.05,
+      "games": 21,
+      "ortg": 116.87,
+      "pace": 100.4,
       "ready": true,
       "team": "Los Angeles Lakers"
     },
     {
-      "drtg": 109.5,
-      "games": 21,
-      "ortg": 116.11,
-      "pace": 100.6,
+      "drtg": 109.13,
+      "games": 22,
+      "ortg": 115.14,
+      "pace": 100.35,
       "ready": true,
       "team": "Memphis Grizzlies"
     },
@@ -1930,66 +1605,66 @@
       "team": "Miami Heat"
     },
     {
-      "drtg": 117.29,
-      "games": 22,
-      "ortg": 109.08,
-      "pace": 100.88,
+      "drtg": 116.76,
+      "games": 23,
+      "ortg": 109.27,
+      "pace": 100.87,
       "ready": true,
       "team": "Milwaukee Bucks"
     },
     {
-      "drtg": 102.78,
-      "games": 21,
-      "ortg": 113.67,
-      "pace": 101.42,
+      "drtg": 103.49,
+      "games": 22,
+      "ortg": 113.94,
+      "pace": 101.53,
       "ready": true,
       "team": "Minnesota Timberwolves"
     },
     {
-      "drtg": 116.58,
-      "games": 18,
-      "ortg": 108.52,
-      "pace": 102.08,
+      "drtg": 116.88,
+      "games": 19,
+      "ortg": 108.83,
+      "pace": 102.38,
       "ready": true,
       "team": "New Orleans Pelicans"
     },
     {
-      "drtg": 108.66,
-      "games": 20,
-      "ortg": 112.18,
-      "pace": 97.66,
+      "drtg": 108.88,
+      "games": 21,
+      "ortg": 111.82,
+      "pace": 97.7,
       "ready": true,
       "team": "New York Knicks"
     },
     {
-      "drtg": 109.93,
-      "games": 21,
-      "ortg": 112.06,
-      "pace": 100.59,
+      "drtg": 110.19,
+      "games": 22,
+      "ortg": 112.07,
+      "pace": 100.51,
       "ready": true,
       "team": "Oklahoma City Thunder"
     },
     {
-      "drtg": 111.82,
-      "games": 18,
-      "ortg": 110.04,
-      "pace": 97.49,
+      "drtg": 111.15,
+      "games": 19,
+      "ortg": 109.74,
+      "pace": 97.6,
       "ready": true,
       "team": "Orlando Magic"
     },
     {
-      "drtg": 111.58,
-      "games": 22,
-      "ortg": 113.18,
-      "pace": 100.13,
+      "drtg": 111.18,
+      "games": 23,
+      "ortg": 113.33,
+      "pace": 100.2,
       "ready": true,
       "team": "Philadelphia 76ers"
     },
     {
-      "drtg": 114.12,
-      "games": 19,
-      "ortg": 112.67,
-      "pace": 99.03,
+      "drtg": 113.53,
+      "games": 20,
+      "ortg": 112.78,
+      "pace": 99.13,
       "ready": true,
       "team": "Phoenix Suns"
     },
@@ -2002,26 +1677,26 @@
       "team": "Portland Trail Blazers"
     },
     {
-      "drtg": 118.61,
-      "games": 20,
-      "ortg": 105.49,
-      "pace": 100.91,
+      "drtg": 118.43,
+      "games": 21,
+      "ortg": 105.33,
+      "pace": 100.81,
       "ready": true,
       "team": "Sacramento Kings"
     },
     {
-      "drtg": 106.76,
-      "games": 21,
-      "ortg": 116.33,
-      "pace": 100.74,
+      "drtg": 106.83,
+      "games": 22,
+      "ortg": 116.55,
+      "pace": 100.66,
       "ready": true,
       "team": "San Antonio Spurs"
     },
     {
-      "drtg": 112.55,
-      "games": 19,
-      "ortg": 113.61,
-      "pace": 99.32,
+      "drtg": 112.98,
+      "games": 20,
+      "ortg": 113.34,
+      "pace": 99.39,
       "ready": true,
       "team": "Toronto Raptors"
     },

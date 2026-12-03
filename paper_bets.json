@@ -1134,6 +1134,7 @@
     "units": 0.8772
   },
   "401910078|v1": {
+    "actual": 204.0,
     "away": "Charlotte Hornets",
     "book": "MyBookie.ag",
     "date": "2026-12-03T00:30Z",
@@ -1145,12 +1146,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 213.9,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-02T10:55:57.358507+00:00",
-    "units": null
+    "units": -1
   },
   "401910078|v2": {
+    "actual": 204.0,
     "away": "Charlotte Hornets",
     "book": "FanDuel",
     "date": "2026-12-03T00:30Z",
@@ -1162,12 +1164,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 211.8,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-02T17:02:14.598427+00:00",
-    "units": null
+    "units": -1
   },
   "401910084|v1": {
+    "actual": 246.0,
     "away": "Minnesota Timberwolves",
     "book": "MyBookie.ag",
     "date": "2026-12-03T03:30Z",
@@ -1179,12 +1182,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 221.1,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-02T17:02:14.598427+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910088|v1": {
+    "actual": 229.0,
     "away": "Toronto Raptors",
     "book": "MyBookie.ag",
     "date": "2026-12-03T01:00Z",
@@ -1196,12 +1200,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 224.7,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-02T10:55:57.358507+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910088|v2": {
+    "actual": 229.0,
     "away": "Toronto Raptors",
     "book": "MyBookie.ag",
     "date": "2026-12-03T01:00Z",
@@ -1213,9 +1218,9 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 225.0,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-02T10:55:57.358507+00:00",
-    "units": null
+    "units": 0.9091
   }
 }
