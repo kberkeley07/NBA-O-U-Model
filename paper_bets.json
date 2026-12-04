@@ -359,6 +359,23 @@
     "timestamp": "2026-11-27T21:19:30.132618+00:00",
     "units": -1
   },
+  "401909452|v1": {
+    "away": "Boston Celtics",
+    "book": "DraftKings",
+    "date": "2026-12-06T00:30Z",
+    "edge": 5.79,
+    "event_id": "401909452",
+    "home": "Detroit Pistons",
+    "line": 207.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 213.3,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-04T10:49:23.250283+00:00",
+    "units": null
+  },
   "401909968|v1": {
     "actual": 191.0,
     "away": "Boston Celtics",
