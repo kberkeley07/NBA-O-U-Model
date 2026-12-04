@@ -8,21 +8,21 @@
       "home_score": null,
       "id": "401909450",
       "market": {
-        "book": "LowVig.ag",
-        "consensus_line": 227.0,
-        "line": 227.0,
+        "book": "DraftKings",
+        "consensus_line": 226.5,
+        "line": 226.5,
         "offers": 9,
-        "over_price": -107.0,
+        "over_price": -113.0,
         "under_price": -107.0
       },
       "prediction": {
         "away_games": 23,
-        "edge": -1.0,
+        "edge": -0.5,
         "home_games": 20,
         "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
         "original": {
           "away_points": 113.27,
-          "edge": -0.4,
+          "edge": 0.1,
           "home_points": 113.32,
           "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
           "pace": 101.97,
@@ -47,12 +47,12 @@
       "home_score": null,
       "id": "401909451",
       "market": {
-        "book": "DraftKings",
+        "book": "FanDuel",
         "consensus_line": 224.5,
         "line": 224.5,
         "offers": 9,
-        "over_price": -110.0,
-        "under_price": -110.0
+        "over_price": -112.0,
+        "under_price": -108.0
       },
       "prediction": {
         "away_games": 22,
@@ -89,7 +89,7 @@
         "book": "DraftKings",
         "consensus_line": 207.5,
         "line": 207.5,
-        "offers": 7,
+        "offers": 8,
         "over_price": -110.0,
         "under_price": -110.0
       },
@@ -128,7 +128,7 @@
         "book": "DraftKings",
         "consensus_line": 224.5,
         "line": 224.5,
-        "offers": 7,
+        "offers": 8,
         "over_price": -112.0,
         "under_price": -108.0
       },
@@ -157,7 +157,7 @@
       "status": "scheduled"
     }
   ],
-  "generated_at": "2026-12-04T10:49:23.250283+00:00",
+  "generated_at": "2026-12-04T20:53:20.152460+00:00",
   "notes": [
     "V1 exactly reproduces the original Excel arithmetic using 2026–27 derived pace/ratings; inputs are approximate, not the old workbook values.",
     "Historical Excel workbook reports 40–28, +8.1128u but does not prove predictions were frozen at tipoff.",
@@ -1447,9 +1447,9 @@
     "games_archived": 325,
     "injuries_integrated": false,
     "odds_configured": true,
-    "odds_credits_remaining": "493",
+    "odds_credits_remaining": "492",
     "odds_events_available": 4,
-    "odds_snapshots_saved": 765,
+    "odds_snapshots_saved": 769,
     "teams_ready": 30,
     "teams_with_stats": 30
   },
