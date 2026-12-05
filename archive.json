@@ -1819,6 +1819,32 @@
     "period": 4,
     "status": "final"
   },
+  "401909451": {
+    "away": "San Antonio Spurs",
+    "away_box": {
+      "fga": 88.0,
+      "fta": 30.0,
+      "orb": 7.0,
+      "poss": 101.2,
+      "tov": 7.0
+    },
+    "away_score": 129.0,
+    "away_team_id": "24",
+    "date": "2026-12-05T02:30Z",
+    "home": "Dallas Mavericks",
+    "home_box": {
+      "fga": 97.0,
+      "fta": 22.0,
+      "orb": 15.0,
+      "poss": 100.68,
+      "tov": 9.0
+    },
+    "home_score": 122.0,
+    "home_team_id": "6",
+    "id": "401909451",
+    "period": 4,
+    "status": "final"
+  },
   "401909834": {
     "away": "Atlanta Hawks",
     "away_box": {

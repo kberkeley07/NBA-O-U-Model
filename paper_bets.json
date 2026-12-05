@@ -1239,5 +1239,22 @@
     "side": "OVER",
     "timestamp": "2026-12-02T10:55:57.358507+00:00",
     "units": 0.9091
+  },
+  "401937096|v2": {
+    "away": "Phoenix Suns",
+    "book": "FanDuel",
+    "date": "2026-12-06T20:30Z",
+    "edge": 7.0,
+    "event_id": "401937096",
+    "home": "Houston Rockets",
+    "line": 220.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 227.5,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-05T20:31:55.073826+00:00",
+    "units": null
   }
 }
