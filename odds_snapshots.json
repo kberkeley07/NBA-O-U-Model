@@ -9226,5 +9226,29 @@
     "offers": 8,
     "over_price": -112.0,
     "under_price": -108.0
+  },
+  {
+    "away": "Boston Celtics",
+    "book": "LowVig.ag",
+    "captured_at": "2026-12-05T03:08:41.314615+00:00",
+    "commence_time": "2026-12-06T00:30Z",
+    "event_id": "401909452",
+    "home": "Detroit Pistons",
+    "line": 206.0,
+    "offers": 9,
+    "over_price": -107.0,
+    "under_price": -107.0
+  },
+  {
+    "away": "Memphis Grizzlies",
+    "book": "LowVig.ag",
+    "captured_at": "2026-12-05T03:08:41.314615+00:00",
+    "commence_time": "2026-12-06T03:00Z",
+    "event_id": "401909453",
+    "home": "Portland Trail Blazers",
+    "line": 224.0,
+    "offers": 9,
+    "over_price": -107.0,
+    "under_price": -107.0
   }
 ]

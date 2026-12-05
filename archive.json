@@ -1793,6 +1793,32 @@
     "period": 4,
     "status": "final"
   },
+  "401909450": {
+    "away": "Philadelphia 76ers",
+    "away_box": {
+      "fga": 85.0,
+      "fta": 25.0,
+      "orb": 7.0,
+      "poss": 97.0,
+      "tov": 8.0
+    },
+    "away_score": 98.0,
+    "away_team_id": "20",
+    "date": "2026-12-05T00:00Z",
+    "home": "Atlanta Hawks",
+    "home_box": {
+      "fga": 81.0,
+      "fta": 19.0,
+      "orb": 10.0,
+      "poss": 93.36,
+      "tov": 14.0
+    },
+    "home_score": 107.0,
+    "home_team_id": "1",
+    "id": "401909450",
+    "period": 4,
+    "status": "final"
+  },
   "401909834": {
     "away": "Atlanta Hawks",
     "away_box": {
