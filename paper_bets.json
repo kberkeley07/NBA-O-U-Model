@@ -360,6 +360,7 @@
     "units": -1
   },
   "401909452|v1": {
+    "actual": 220.0,
     "away": "Boston Celtics",
     "book": "DraftKings",
     "date": "2026-12-06T00:30Z",
@@ -371,10 +372,10 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 213.3,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-04T10:49:23.250283+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401909968|v1": {
     "actual": 191.0,
@@ -1255,6 +1256,74 @@
     "result": "pending",
     "side": "OVER",
     "timestamp": "2026-12-05T20:31:55.073826+00:00",
+    "units": null
+  },
+  "401937097|v1": {
+    "away": "Milwaukee Bucks",
+    "book": "DraftKings",
+    "date": "2026-12-06T22:00Z",
+    "edge": -6.74,
+    "event_id": "401937097",
+    "home": "Utah Jazz",
+    "line": 231.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 224.8,
+    "result": "pending",
+    "side": "UNDER",
+    "timestamp": "2026-12-06T20:33:54.370228+00:00",
+    "units": null
+  },
+  "401937097|v2": {
+    "away": "Milwaukee Bucks",
+    "book": "DraftKings",
+    "date": "2026-12-06T22:00Z",
+    "edge": -6.8,
+    "event_id": "401937097",
+    "home": "Utah Jazz",
+    "line": 231.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 224.7,
+    "result": "pending",
+    "side": "UNDER",
+    "timestamp": "2026-12-06T20:33:54.370228+00:00",
+    "units": null
+  },
+  "401937102|v1": {
+    "away": "Sacramento Kings",
+    "book": "DraftKings",
+    "date": "2026-12-07T02:00Z",
+    "edge": -6.13,
+    "event_id": "401937102",
+    "home": "Denver Nuggets",
+    "line": 230.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -108.0,
+    "projection": 224.4,
+    "result": "pending",
+    "side": "UNDER",
+    "timestamp": "2026-12-06T20:33:54.370228+00:00",
+    "units": null
+  },
+  "401937102|v2": {
+    "away": "Sacramento Kings",
+    "book": "DraftKings",
+    "date": "2026-12-07T02:00Z",
+    "edge": -5.9,
+    "event_id": "401937102",
+    "home": "Denver Nuggets",
+    "line": 230.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -108.0,
+    "projection": 224.6,
+    "result": "pending",
+    "side": "UNDER",
+    "timestamp": "2026-12-06T20:33:54.370228+00:00",
     "units": null
   }
 }
