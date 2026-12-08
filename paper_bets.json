@@ -1332,6 +1332,7 @@
     "units": 0.9259
   },
   "401937104|v1": {
+    "actual": 228.0,
     "away": "Charlotte Hornets",
     "book": "FanDuel",
     "date": "2026-12-08T00:30Z",
@@ -1343,12 +1344,13 @@
     "paper_only": true,
     "price": -114.0,
     "projection": 219.0,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-07T02:54:35.093497+00:00",
-    "units": null
+    "units": 0.8772
   },
   "401937104|v2": {
+    "actual": 228.0,
     "away": "Charlotte Hornets",
     "book": "FanDuel",
     "date": "2026-12-08T00:30Z",
@@ -1360,9 +1362,9 @@
     "paper_only": true,
     "price": -114.0,
     "projection": 218.6,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-07T02:54:35.093497+00:00",
-    "units": null
+    "units": 0.8772
   }
 }
