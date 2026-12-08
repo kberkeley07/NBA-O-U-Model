@@ -8708,5 +8708,31 @@
     "id": "401937101",
     "period": 4,
     "status": "final"
+  },
+  "401937102": {
+    "away": "Sacramento Kings",
+    "away_box": {
+      "fga": 89.0,
+      "fta": 17.0,
+      "orb": 11.0,
+      "poss": 98.48,
+      "tov": 13.0
+    },
+    "away_score": 102.0,
+    "away_team_id": "23",
+    "date": "2026-12-07T02:00Z",
+    "home": "Denver Nuggets",
+    "home_box": {
+      "fga": 91.0,
+      "fta": 13.0,
+      "orb": 10.0,
+      "poss": 94.72,
+      "tov": 8.0
+    },
+    "home_score": 115.0,
+    "home_team_id": "7",
+    "id": "401937102",
+    "period": 4,
+    "status": "final"
   }
 }

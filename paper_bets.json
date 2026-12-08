@@ -1296,6 +1296,7 @@
     "units": -1
   },
   "401937102|v1": {
+    "actual": 217.0,
     "away": "Sacramento Kings",
     "book": "DraftKings",
     "date": "2026-12-07T02:00Z",
@@ -1307,12 +1308,13 @@
     "paper_only": true,
     "price": -108.0,
     "projection": 224.4,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-06T20:33:54.370228+00:00",
-    "units": null
+    "units": 0.9259
   },
   "401937102|v2": {
+    "actual": 217.0,
     "away": "Sacramento Kings",
     "book": "DraftKings",
     "date": "2026-12-07T02:00Z",
@@ -1324,10 +1326,10 @@
     "paper_only": true,
     "price": -108.0,
     "projection": 224.6,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-06T20:33:54.370228+00:00",
-    "units": null
+    "units": 0.9259
   },
   "401937104|v1": {
     "away": "Charlotte Hornets",

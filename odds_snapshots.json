@@ -9574,5 +9574,29 @@
     "offers": 9,
     "over_price": -106.0,
     "under_price": -114.0
+  },
+  {
+    "away": "Boston Celtics",
+    "book": "LowVig.ag",
+    "captured_at": "2026-12-08T02:03:27.814993+00:00",
+    "commence_time": "2026-12-09T00:00Z",
+    "event_id": "401937079",
+    "home": "Atlanta Hawks",
+    "line": 216.0,
+    "offers": 9,
+    "over_price": -113.0,
+    "under_price": -102.0
+  },
+  {
+    "away": "San Antonio Spurs",
+    "book": "DraftKings",
+    "captured_at": "2026-12-08T02:03:27.814993+00:00",
+    "commence_time": "2026-12-09T02:30Z",
+    "event_id": "401937080",
+    "home": "Memphis Grizzlies",
+    "line": 219.5,
+    "offers": 8,
+    "over_price": -108.0,
+    "under_price": -112.0
   }
 ]
