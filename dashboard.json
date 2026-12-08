@@ -9,20 +9,20 @@
       "id": "401937079",
       "market": {
         "book": "DraftKings",
-        "consensus_line": 216.5,
-        "line": 216.5,
+        "consensus_line": 217.5,
+        "line": 217.5,
         "offers": 9,
-        "over_price": -108.0,
-        "under_price": -112.0
+        "over_price": -107.0,
+        "under_price": -113.0
       },
       "prediction": {
         "away_games": 22,
-        "edge": 1.7,
+        "edge": 0.7,
         "home_games": 21,
         "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
         "original": {
           "away_points": 111.4,
-          "edge": 3.91,
+          "edge": 2.91,
           "home_points": 109.01,
           "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
           "pace": 100.66,
@@ -47,39 +47,39 @@
       "home_score": null,
       "id": "401937080",
       "market": {
-        "book": "DraftKings",
-        "consensus_line": 219.5,
-        "line": 219.5,
+        "book": "BetOnline.ag",
+        "consensus_line": 217.0,
+        "line": 217.0,
         "offers": 9,
-        "over_price": -108.0,
-        "under_price": -112.0
+        "over_price": -107.0,
+        "under_price": -113.0
       },
       "prediction": {
         "away_games": 23,
-        "edge": 5.2,
+        "edge": 7.7,
         "home_games": 23,
         "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
         "original": {
           "away_points": 113.06,
-          "edge": 5.15,
+          "edge": 7.65,
           "home_points": 111.59,
           "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
           "pace": 100.31,
           "preview": false,
           "preview_direction": null,
           "total": 224.7,
-          "watch": null
+          "watch": "OVER"
         },
         "pace": 100.3,
         "preview": false,
         "preview_direction": null,
         "total": 224.7,
-        "watch": null
+        "watch": "OVER"
       },
       "status": "scheduled"
     }
   ],
-  "generated_at": "2026-12-08T07:18:15.734080+00:00",
+  "generated_at": "2026-12-08T23:35:15.062182+00:00",
   "notes": [
     "V1 exactly reproduces the original Excel arithmetic using 2026–27 derived pace/ratings; inputs are approximate, not the old workbook values.",
     "Historical Excel workbook reports 40–28, +8.1128u but does not prove predictions were frozen at tipoff.",
@@ -91,6 +91,40 @@
     "Watch signals are research/paper-tracking labels, not verified betting advantages."
   ],
   "paper_bets": [
+    {
+      "away": "San Antonio Spurs",
+      "book": "BetOnline.ag",
+      "date": "2026-12-09T02:30Z",
+      "edge": 7.65,
+      "event_id": "401937080",
+      "home": "Memphis Grizzlies",
+      "line": 217.0,
+      "model": "v1",
+      "paper_only": true,
+      "price": -107.0,
+      "projection": 224.7,
+      "result": "pending",
+      "side": "OVER",
+      "timestamp": "2026-12-08T23:35:15.062182+00:00",
+      "units": null
+    },
+    {
+      "away": "San Antonio Spurs",
+      "book": "BetOnline.ag",
+      "date": "2026-12-09T02:30Z",
+      "edge": 7.7,
+      "event_id": "401937080",
+      "home": "Memphis Grizzlies",
+      "line": 217.0,
+      "model": "v2",
+      "paper_only": true,
+      "price": -107.0,
+      "projection": 224.7,
+      "result": "pending",
+      "side": "OVER",
+      "timestamp": "2026-12-08T23:35:15.062182+00:00",
+      "units": null
+    },
     {
       "actual": 228.0,
       "away": "Charlotte Hornets",
@@ -1462,7 +1496,7 @@
   ],
   "performance": {
     "losses": 16,
-    "pending": 0,
+    "pending": 1,
     "pushes": 0,
     "units": 2.23,
     "wins": 20
@@ -1470,14 +1504,14 @@
   "performance_by_model": {
     "v1": {
       "losses": 15,
-      "pending": 0,
+      "pending": 1,
       "pushes": 0,
       "units": 7.81,
       "wins": 25
     },
     "v2": {
       "losses": 16,
-      "pending": 0,
+      "pending": 1,
       "pushes": 0,
       "units": 2.23,
       "wins": 20
@@ -1496,9 +1530,9 @@
     "games_archived": 340,
     "injuries_integrated": false,
     "odds_configured": true,
-    "odds_credits_remaining": "485",
+    "odds_credits_remaining": "484",
     "odds_events_available": 2,
-    "odds_snapshots_saved": 802,
+    "odds_snapshots_saved": 804,
     "teams_ready": 30,
     "teams_with_stats": 30
   },
