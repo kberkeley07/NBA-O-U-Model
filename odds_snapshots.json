@@ -9646,5 +9646,17 @@
     "offers": 9,
     "over_price": -107.0,
     "under_price": -113.0
+  },
+  {
+    "away": "New York Knicks",
+    "book": "FanDuel",
+    "captured_at": "2026-12-09T06:11:42.831909+00:00",
+    "commence_time": "2026-12-11T00:00Z",
+    "event_id": "401937107",
+    "home": "Charlotte Hornets",
+    "line": 205.5,
+    "offers": 1,
+    "over_price": -110.0,
+    "under_price": -110.0
   }
 ]

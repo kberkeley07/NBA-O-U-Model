@@ -1242,6 +1242,7 @@
     "units": 0.9091
   },
   "401937080|v1": {
+    "actual": 200.0,
     "away": "San Antonio Spurs",
     "book": "BetOnline.ag",
     "date": "2026-12-09T02:30Z",
@@ -1253,12 +1254,13 @@
     "paper_only": true,
     "price": -107.0,
     "projection": 224.7,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-08T23:35:15.062182+00:00",
-    "units": null
+    "units": -1
   },
   "401937080|v2": {
+    "actual": 200.0,
     "away": "San Antonio Spurs",
     "book": "BetOnline.ag",
     "date": "2026-12-09T02:30Z",
@@ -1270,10 +1272,10 @@
     "paper_only": true,
     "price": -107.0,
     "projection": 224.7,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-08T23:35:15.062182+00:00",
-    "units": null
+    "units": -1
   },
   "401937096|v2": {
     "actual": 231.0,
@@ -1400,5 +1402,39 @@
     "side": "OVER",
     "timestamp": "2026-12-07T02:54:35.093497+00:00",
     "units": 0.8772
+  },
+  "401937107|v1": {
+    "away": "New York Knicks",
+    "book": "FanDuel",
+    "date": "2026-12-11T00:00Z",
+    "edge": 9.49,
+    "event_id": "401937107",
+    "home": "Charlotte Hornets",
+    "line": 205.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 215.0,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-09T06:11:42.831909+00:00",
+    "units": null
+  },
+  "401937107|v2": {
+    "away": "New York Knicks",
+    "book": "FanDuel",
+    "date": "2026-12-11T00:00Z",
+    "edge": 8.1,
+    "event_id": "401937107",
+    "home": "Charlotte Hornets",
+    "line": 205.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 213.6,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-09T06:11:42.831909+00:00",
+    "units": null
   }
 }
