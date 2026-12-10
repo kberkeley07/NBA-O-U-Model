@@ -377,6 +377,40 @@
     "timestamp": "2026-12-04T10:49:23.250283+00:00",
     "units": 0.9091
   },
+  "401909456|v1": {
+    "away": "San Antonio Spurs",
+    "book": "FanDuel",
+    "date": "2026-12-12T01:00Z",
+    "edge": 7.79,
+    "event_id": "401909456",
+    "home": "Boston Celtics",
+    "line": 211.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -115.0,
+    "projection": 219.3,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-10T09:58:29.322808+00:00",
+    "units": null
+  },
+  "401909456|v2": {
+    "away": "San Antonio Spurs",
+    "book": "FanDuel",
+    "date": "2026-12-12T01:00Z",
+    "edge": 6.3,
+    "event_id": "401909456",
+    "home": "Boston Celtics",
+    "line": 211.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -115.0,
+    "projection": 217.8,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-10T09:58:29.322808+00:00",
+    "units": null
+  },
   "401909968|v1": {
     "actual": 191.0,
     "away": "Boston Celtics",
@@ -1503,6 +1537,23 @@
     "result": "pending",
     "side": "UNDER",
     "timestamp": "2026-12-10T03:06:04.815489+00:00",
+    "units": null
+  },
+  "401937116|v1": {
+    "away": "Minnesota Timberwolves",
+    "book": "DraftKings",
+    "date": "2026-12-11T03:00Z",
+    "edge": 6.27,
+    "event_id": "401937116",
+    "home": "Sacramento Kings",
+    "line": 216.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 222.8,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-10T09:58:29.322808+00:00",
     "units": null
   }
 }
