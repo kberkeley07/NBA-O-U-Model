@@ -8,21 +8,21 @@
       "home_score": null,
       "id": "401909456",
       "market": {
-        "book": "BetRivers",
-        "consensus_line": 212.5,
-        "line": 212.5,
+        "book": "FanDuel",
+        "consensus_line": 213.5,
+        "line": 213.5,
         "offers": 8,
-        "over_price": -107.0,
-        "under_price": -115.0
+        "over_price": -106.0,
+        "under_price": -114.0
       },
       "prediction": {
         "away_games": 24,
-        "edge": 5.3,
+        "edge": 4.3,
         "home_games": 23,
         "model_version": "v0.3 adjusted model (2026–27 baseline, unvalidated)",
         "original": {
           "away_points": 110.11,
-          "edge": 6.79,
+          "edge": 5.79,
           "home_points": 109.18,
           "model_version": "Excel v1 exact formula, 2026–27 estimated inputs",
           "pace": 99.35,
@@ -162,7 +162,7 @@
         "pace": 100.9,
         "preview": false,
         "preview_direction": null,
-        "total": 230.1,
+        "total": 230.0,
         "watch": null
       },
       "status": "scheduled"
@@ -296,7 +296,7 @@
       "status": "scheduled"
     }
   ],
-  "generated_at": "2026-12-11T05:53:40.378083+00:00",
+  "generated_at": "2026-12-11T11:10:59.717622+00:00",
   "notes": [
     "V1 exactly reproduces the original Excel arithmetic using 2026–27 derived pace/ratings; inputs are approximate, not the old workbook values.",
     "Historical Excel workbook reports 40–28, +8.1128u but does not prove predictions were frozen at tipoff.",
@@ -1906,12 +1906,12 @@
     "watch_edge": 5.5
   },
   "source_status": {
-    "games_archived": 354,
+    "games_archived": 355,
     "injuries_integrated": false,
     "odds_configured": true,
-    "odds_credits_remaining": "480",
-    "odds_events_available": 3,
-    "odds_snapshots_saved": 833,
+    "odds_credits_remaining": "479",
+    "odds_events_available": 1,
+    "odds_snapshots_saved": 834,
     "teams_ready": 30,
     "teams_with_stats": 30
   },
@@ -1997,10 +1997,10 @@
       "team": "Golden State Warriors"
     },
     {
-      "drtg": 110.23,
-      "games": 23,
-      "ortg": 120.82,
-      "pace": 97.99,
+      "drtg": 110.22,
+      "games": 24,
+      "ortg": 120.74,
+      "pace": 98.35,
       "ready": true,
       "team": "Houston Rockets"
     },
@@ -2013,10 +2013,10 @@
       "team": "Indiana Pacers"
     },
     {
-      "drtg": 114.45,
-      "games": 21,
-      "ortg": 109.19,
-      "pace": 99.82,
+      "drtg": 114.67,
+      "games": 22,
+      "ortg": 109.23,
+      "pace": 99.96,
       "ready": true,
       "team": "Los Angeles Clippers"
     },

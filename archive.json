@@ -9151,6 +9151,32 @@
     "period": 4,
     "status": "final"
   },
+  "401937117": {
+    "away": "Houston Rockets",
+    "away_box": {
+      "fga": 90.0,
+      "fta": 31.0,
+      "orb": 10.0,
+      "poss": 106.64,
+      "tov": 13.0
+    },
+    "away_score": 127.0,
+    "away_team_id": "10",
+    "date": "2026-12-11T03:30Z",
+    "home": "Los Angeles Clippers",
+    "home_box": {
+      "fga": 89.0,
+      "fta": 29.0,
+      "orb": 12.0,
+      "poss": 102.76,
+      "tov": 13.0
+    },
+    "home_score": 113.0,
+    "home_team_id": "12",
+    "id": "401937117",
+    "period": 4,
+    "status": "final"
+  },
   "401938680": {
     "away": "Detroit Pistons",
     "away_box": {
