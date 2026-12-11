@@ -1438,6 +1438,7 @@
     "units": 0.8772
   },
   "401937107|v1": {
+    "actual": 217.0,
     "away": "New York Knicks",
     "book": "FanDuel",
     "date": "2026-12-11T00:00Z",
@@ -1449,12 +1450,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 215.0,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-09T06:11:42.831909+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401937107|v2": {
+    "actual": 217.0,
     "away": "New York Knicks",
     "book": "FanDuel",
     "date": "2026-12-11T00:00Z",
@@ -1466,12 +1468,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 213.6,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-09T06:11:42.831909+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401937109|v1": {
+    "actual": 211.0,
     "away": "Indiana Pacers",
     "book": "FanDuel",
     "date": "2026-12-11T00:00Z",
@@ -1483,12 +1486,13 @@
     "paper_only": true,
     "price": -112.0,
     "projection": 224.7,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-10T03:06:04.815489+00:00",
-    "units": null
+    "units": 0.8929
   },
   "401937109|v2": {
+    "actual": 211.0,
     "away": "Indiana Pacers",
     "book": "FanDuel",
     "date": "2026-12-11T00:00Z",
@@ -1500,12 +1504,13 @@
     "paper_only": true,
     "price": -112.0,
     "projection": 224.9,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-10T03:06:04.815489+00:00",
-    "units": null
+    "units": 0.8929
   },
   "401937114|v1": {
+    "actual": 259.0,
     "away": "Denver Nuggets",
     "book": "MyBookie.ag",
     "date": "2026-12-11T03:00Z",
@@ -1517,12 +1522,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 222.5,
-    "result": "pending",
+    "result": "loss",
     "side": "UNDER",
     "timestamp": "2026-12-10T03:06:04.815489+00:00",
-    "units": null
+    "units": -1
   },
   "401937114|v2": {
+    "actual": 259.0,
     "away": "Denver Nuggets",
     "book": "MyBookie.ag",
     "date": "2026-12-11T03:00Z",
@@ -1534,12 +1540,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 222.4,
-    "result": "pending",
+    "result": "loss",
     "side": "UNDER",
     "timestamp": "2026-12-10T03:06:04.815489+00:00",
-    "units": null
+    "units": -1
   },
   "401937116|v1": {
+    "actual": 215.0,
     "away": "Minnesota Timberwolves",
     "book": "DraftKings",
     "date": "2026-12-11T03:00Z",
@@ -1551,9 +1558,9 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 222.8,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-10T09:58:29.322808+00:00",
-    "units": null
+    "units": -1
   }
 }

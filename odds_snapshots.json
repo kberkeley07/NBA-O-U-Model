@@ -9982,5 +9982,17 @@
     "offers": 7,
     "over_price": -115.0,
     "under_price": -105.0
+  },
+  {
+    "away": "San Antonio Spurs",
+    "book": "BetRivers",
+    "captured_at": "2026-12-11T05:53:40.378083+00:00",
+    "commence_time": "2026-12-12T01:00Z",
+    "event_id": "401909456",
+    "home": "Boston Celtics",
+    "line": 212.5,
+    "offers": 8,
+    "over_price": -107.0,
+    "under_price": -115.0
   }
 ]
