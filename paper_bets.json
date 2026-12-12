@@ -378,6 +378,7 @@
     "units": 0.9091
   },
   "401909456|v1": {
+    "actual": 178.0,
     "away": "San Antonio Spurs",
     "book": "FanDuel",
     "date": "2026-12-12T01:00Z",
@@ -389,12 +390,13 @@
     "paper_only": true,
     "price": -115.0,
     "projection": 219.3,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-10T09:58:29.322808+00:00",
-    "units": null
+    "units": -1
   },
   "401909456|v2": {
+    "actual": 178.0,
     "away": "San Antonio Spurs",
     "book": "FanDuel",
     "date": "2026-12-12T01:00Z",
@@ -406,10 +408,10 @@
     "paper_only": true,
     "price": -115.0,
     "projection": 217.8,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-10T09:58:29.322808+00:00",
-    "units": null
+    "units": -1
   },
   "401909968|v1": {
     "actual": 191.0,
@@ -1274,6 +1276,57 @@
     "side": "OVER",
     "timestamp": "2026-12-02T10:55:57.358507+00:00",
     "units": 0.9091
+  },
+  "401910095|v1": {
+    "away": "Minnesota Timberwolves",
+    "book": "FanDuel",
+    "date": "2026-12-13T02:00Z",
+    "edge": 5.96,
+    "event_id": "401910095",
+    "home": "Phoenix Suns",
+    "line": 216.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -108.0,
+    "projection": 222.5,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-12T05:54:15.925038+00:00",
+    "units": null
+  },
+  "401910096|v1": {
+    "away": "Denver Nuggets",
+    "book": "FanDuel",
+    "date": "2026-12-13T02:30Z",
+    "edge": -11.77,
+    "event_id": "401910096",
+    "home": "Utah Jazz",
+    "line": 235.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -112.0,
+    "projection": 223.7,
+    "result": "pending",
+    "side": "UNDER",
+    "timestamp": "2026-12-12T05:54:15.925038+00:00",
+    "units": null
+  },
+  "401910096|v2": {
+    "away": "Denver Nuggets",
+    "book": "FanDuel",
+    "date": "2026-12-13T02:30Z",
+    "edge": -11.7,
+    "event_id": "401910096",
+    "home": "Utah Jazz",
+    "line": 235.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -112.0,
+    "projection": 223.8,
+    "result": "pending",
+    "side": "UNDER",
+    "timestamp": "2026-12-12T05:54:15.925038+00:00",
+    "units": null
   },
   "401937080|v1": {
     "actual": 200.0,
