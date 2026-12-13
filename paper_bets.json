@@ -1278,6 +1278,7 @@
     "units": 0.9091
   },
   "401910095|v1": {
+    "actual": 250.0,
     "away": "Minnesota Timberwolves",
     "book": "FanDuel",
     "date": "2026-12-13T02:00Z",
@@ -1289,12 +1290,13 @@
     "paper_only": true,
     "price": -108.0,
     "projection": 222.5,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-12T05:54:15.925038+00:00",
-    "units": null
+    "units": 0.9259
   },
   "401910096|v1": {
+    "actual": 260.0,
     "away": "Denver Nuggets",
     "book": "FanDuel",
     "date": "2026-12-13T02:30Z",
@@ -1306,12 +1308,13 @@
     "paper_only": true,
     "price": -112.0,
     "projection": 223.7,
-    "result": "pending",
+    "result": "loss",
     "side": "UNDER",
     "timestamp": "2026-12-12T05:54:15.925038+00:00",
-    "units": null
+    "units": -1
   },
   "401910096|v2": {
+    "actual": 260.0,
     "away": "Denver Nuggets",
     "book": "FanDuel",
     "date": "2026-12-13T02:30Z",
@@ -1323,10 +1326,10 @@
     "paper_only": true,
     "price": -112.0,
     "projection": 223.8,
-    "result": "pending",
+    "result": "loss",
     "side": "UNDER",
     "timestamp": "2026-12-12T05:54:15.925038+00:00",
-    "units": null
+    "units": -1
   },
   "401910098|v1": {
     "away": "Boston Celtics",
