@@ -8917,6 +8917,32 @@
     "period": 5,
     "status": "final"
   },
+  "401910103": {
+    "away": "New Orleans Pelicans",
+    "away_box": {
+      "fga": 87.0,
+      "fta": 34.0,
+      "orb": 8.0,
+      "poss": 107.96,
+      "tov": 14.0
+    },
+    "away_score": 122.0,
+    "away_team_id": "3",
+    "date": "2026-12-14T02:00Z",
+    "home": "Sacramento Kings",
+    "home_box": {
+      "fga": 86.0,
+      "fta": 29.0,
+      "orb": 9.0,
+      "poss": 107.76,
+      "tov": 18.0
+    },
+    "home_score": 110.0,
+    "home_team_id": "23",
+    "id": "401910103",
+    "period": 4,
+    "status": "final"
+  },
   "401937079": {
     "away": "Boston Celtics",
     "away_box": {
