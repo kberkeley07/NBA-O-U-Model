@@ -10582,5 +10582,29 @@
     "offers": 9,
     "over_price": -113.0,
     "under_price": -102.0
+  },
+  {
+    "away": "San Antonio Spurs",
+    "book": "MyBookie.ag",
+    "captured_at": "2026-12-15T15:45:10.527088+00:00",
+    "commence_time": "2026-12-16T01:00Z",
+    "event_id": "401910115",
+    "home": "Cleveland Cavaliers",
+    "line": 224.5,
+    "offers": 9,
+    "over_price": -110.0,
+    "under_price": -110.0
+  },
+  {
+    "away": "Denver Nuggets",
+    "book": "DraftKings",
+    "captured_at": "2026-12-15T15:45:10.527088+00:00",
+    "commence_time": "2026-12-16T04:00Z",
+    "event_id": "401910116",
+    "home": "Portland Trail Blazers",
+    "line": 233.5,
+    "offers": 9,
+    "over_price": -114.0,
+    "under_price": -106.0
   }
 ]
