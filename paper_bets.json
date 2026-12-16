@@ -1512,6 +1512,7 @@
     "units": 0.9091
   },
   "401910116|v1": {
+    "actual": 231.0,
     "away": "Denver Nuggets",
     "book": "LowVig.ag",
     "date": "2026-12-16T04:00Z",
@@ -1523,12 +1524,13 @@
     "paper_only": true,
     "price": -102.0,
     "projection": 225.7,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-15T10:06:03.665477+00:00",
-    "units": null
+    "units": 0.9804
   },
   "401910116|v2": {
+    "actual": 231.0,
     "away": "Denver Nuggets",
     "book": "LowVig.ag",
     "date": "2026-12-16T04:00Z",
@@ -1540,10 +1542,10 @@
     "paper_only": true,
     "price": -102.0,
     "projection": 225.6,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-15T10:06:03.665477+00:00",
-    "units": null
+    "units": 0.9804
   },
   "401910120|v1": {
     "away": "Golden State Warriors",
@@ -1577,6 +1579,57 @@
     "result": "pending",
     "side": "UNDER",
     "timestamp": "2026-12-16T05:57:53.079954+00:00",
+    "units": null
+  },
+  "401910121|v1": {
+    "away": "Cleveland Cavaliers",
+    "book": "DraftKings",
+    "date": "2026-12-17T00:00Z",
+    "edge": 6.95,
+    "event_id": "401910121",
+    "home": "Orlando Magic",
+    "line": 217.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -105.0,
+    "projection": 224.5,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-16T09:38:10.088101+00:00",
+    "units": null
+  },
+  "401910121|v2": {
+    "away": "Cleveland Cavaliers",
+    "book": "DraftKings",
+    "date": "2026-12-17T00:00Z",
+    "edge": 7.8,
+    "event_id": "401910121",
+    "home": "Orlando Magic",
+    "line": 217.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -105.0,
+    "projection": 225.3,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-16T09:38:10.088101+00:00",
+    "units": null
+  },
+  "401910123|v1": {
+    "away": "San Antonio Spurs",
+    "book": "FanDuel",
+    "date": "2026-12-17T00:30Z",
+    "edge": 6.32,
+    "event_id": "401910123",
+    "home": "Toronto Raptors",
+    "line": 218.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -115.0,
+    "projection": 224.8,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-16T09:38:10.088101+00:00",
     "units": null
   },
   "401910123|v2": {

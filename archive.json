@@ -9255,6 +9255,32 @@
     "period": 4,
     "status": "final"
   },
+  "401910116": {
+    "away": "Denver Nuggets",
+    "away_box": {
+      "fga": 75.0,
+      "fta": 42.0,
+      "orb": 6.0,
+      "poss": 103.48,
+      "tov": 16.0
+    },
+    "away_score": 120.0,
+    "away_team_id": "7",
+    "date": "2026-12-16T04:00Z",
+    "home": "Portland Trail Blazers",
+    "home_box": {
+      "fga": 83.0,
+      "fta": 34.0,
+      "orb": 15.0,
+      "poss": 100.96,
+      "tov": 18.0
+    },
+    "home_score": 111.0,
+    "home_team_id": "22",
+    "id": "401910116",
+    "period": 4,
+    "status": "final"
+  },
   "401937079": {
     "away": "Boston Celtics",
     "away_box": {
