@@ -1548,6 +1548,7 @@
     "units": 0.9804
   },
   "401910118|v1": {
+    "actual": 195.0,
     "away": "Los Angeles Clippers",
     "book": "BetOnline.ag",
     "date": "2026-12-17T00:00Z",
@@ -1559,12 +1560,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 218.1,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-16T21:06:07.419485+00:00",
-    "units": null
+    "units": -1
   },
   "401910118|v2": {
+    "actual": 195.0,
     "away": "Los Angeles Clippers",
     "book": "BetOnline.ag",
     "date": "2026-12-17T00:00Z",
@@ -1576,12 +1578,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 217.0,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-16T21:06:07.419485+00:00",
-    "units": null
+    "units": -1
   },
   "401910120|v1": {
+    "actual": 235.0,
     "away": "Golden State Warriors",
     "book": "BetOnline.ag",
     "date": "2026-12-17T00:00Z",
@@ -1593,12 +1596,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 226.2,
-    "result": "pending",
+    "result": "loss",
     "side": "UNDER",
     "timestamp": "2026-12-16T05:57:53.079954+00:00",
-    "units": null
+    "units": -1
   },
   "401910120|v2": {
+    "actual": 235.0,
     "away": "Golden State Warriors",
     "book": "BetOnline.ag",
     "date": "2026-12-17T00:00Z",
@@ -1610,12 +1614,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 226.5,
-    "result": "pending",
+    "result": "loss",
     "side": "UNDER",
     "timestamp": "2026-12-16T05:57:53.079954+00:00",
-    "units": null
+    "units": -1
   },
   "401910121|v1": {
+    "actual": 242.0,
     "away": "Cleveland Cavaliers",
     "book": "DraftKings",
     "date": "2026-12-17T00:00Z",
@@ -1627,12 +1632,13 @@
     "paper_only": true,
     "price": -105.0,
     "projection": 224.5,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-16T09:38:10.088101+00:00",
-    "units": null
+    "units": 0.9524
   },
   "401910121|v2": {
+    "actual": 242.0,
     "away": "Cleveland Cavaliers",
     "book": "DraftKings",
     "date": "2026-12-17T00:00Z",
@@ -1644,12 +1650,13 @@
     "paper_only": true,
     "price": -105.0,
     "projection": 225.3,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-16T09:38:10.088101+00:00",
-    "units": null
+    "units": 0.9524
   },
   "401910123|v1": {
+    "actual": 199.0,
     "away": "San Antonio Spurs",
     "book": "FanDuel",
     "date": "2026-12-17T00:30Z",
@@ -1661,12 +1668,13 @@
     "paper_only": true,
     "price": -115.0,
     "projection": 224.8,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-16T09:38:10.088101+00:00",
-    "units": null
+    "units": -1
   },
   "401910123|v2": {
+    "actual": 199.0,
     "away": "San Antonio Spurs",
     "book": "FanDuel",
     "date": "2026-12-17T00:30Z",
@@ -1678,12 +1686,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 225.2,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-16T05:57:53.079954+00:00",
-    "units": null
+    "units": -1
   },
   "401910124|v1": {
+    "actual": 227.0,
     "away": "Utah Jazz",
     "book": "FanDuel",
     "date": "2026-12-17T01:00Z",
@@ -1695,12 +1704,13 @@
     "paper_only": true,
     "price": -115.0,
     "projection": 228.0,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-16T05:57:53.079954+00:00",
-    "units": null
+    "units": 0.8696
   },
   "401910124|v2": {
+    "actual": 227.0,
     "away": "Utah Jazz",
     "book": "FanDuel",
     "date": "2026-12-17T01:00Z",
@@ -1712,12 +1722,13 @@
     "paper_only": true,
     "price": -115.0,
     "projection": 228.1,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-16T05:57:53.079954+00:00",
-    "units": null
+    "units": 0.8696
   },
   "401910125|v2": {
+    "actual": 219.0,
     "away": "Miami Heat",
     "book": "FanDuel",
     "date": "2026-12-17T01:00Z",
@@ -1729,10 +1740,10 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 232.2,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-16T21:06:07.419485+00:00",
-    "units": null
+    "units": -1
   },
   "401910132|v1": {
     "away": "Atlanta Hawks",

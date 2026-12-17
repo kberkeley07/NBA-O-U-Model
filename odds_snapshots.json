@@ -11098,5 +11098,41 @@
     "offers": 5,
     "over_price": -110.0,
     "under_price": -110.0
+  },
+  {
+    "away": "Portland Trail Blazers",
+    "book": "MyBookie.ag",
+    "captured_at": "2026-12-17T17:55:57.527422+00:00",
+    "commence_time": "2026-12-18T00:00Z",
+    "event_id": "401910130",
+    "home": "Indiana Pacers",
+    "line": 227.0,
+    "offers": 9,
+    "over_price": -110.0,
+    "under_price": -110.0
+  },
+  {
+    "away": "Dallas Mavericks",
+    "book": "FanDuel",
+    "captured_at": "2026-12-17T17:55:57.527422+00:00",
+    "commence_time": "2026-12-18T00:00Z",
+    "event_id": "401910131",
+    "home": "Philadelphia 76ers",
+    "line": 225.5,
+    "offers": 9,
+    "over_price": -110.0,
+    "under_price": -110.0
+  },
+  {
+    "away": "Atlanta Hawks",
+    "book": "FanDuel",
+    "captured_at": "2026-12-17T17:55:57.527422+00:00",
+    "commence_time": "2026-12-18T02:00Z",
+    "event_id": "401910132",
+    "home": "Denver Nuggets",
+    "line": 233.5,
+    "offers": 9,
+    "over_price": -108.0,
+    "under_price": -112.0
   }
 ]
