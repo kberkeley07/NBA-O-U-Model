@@ -1746,6 +1746,7 @@
     "units": -1
   },
   "401910132|v1": {
+    "actual": 237.0,
     "away": "Atlanta Hawks",
     "book": "FanDuel",
     "date": "2026-12-18T02:00Z",
@@ -1757,12 +1758,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 226.5,
-    "result": "pending",
+    "result": "loss",
     "side": "UNDER",
     "timestamp": "2026-12-17T01:56:19.178310+00:00",
-    "units": null
+    "units": -1
   },
   "401910132|v2": {
+    "actual": 237.0,
     "away": "Atlanta Hawks",
     "book": "FanDuel",
     "date": "2026-12-18T02:00Z",
@@ -1774,9 +1776,26 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 226.1,
-    "result": "pending",
+    "result": "loss",
     "side": "UNDER",
     "timestamp": "2026-12-17T01:56:19.178310+00:00",
+    "units": -1
+  },
+  "401910136|v2": {
+    "away": "Utah Jazz",
+    "book": "FanDuel",
+    "date": "2026-12-19T00:30Z",
+    "edge": -5.8,
+    "event_id": "401910136",
+    "home": "Boston Celtics",
+    "line": 223.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 217.7,
+    "result": "pending",
+    "side": "UNDER",
+    "timestamp": "2026-12-18T17:43:32.701632+00:00",
     "units": null
   },
   "401910137|v1": {
