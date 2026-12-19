@@ -1832,6 +1832,23 @@
     "timestamp": "2026-12-18T01:00:58.502584+00:00",
     "units": null
   },
+  "401910141|v2": {
+    "away": "Phoenix Suns",
+    "book": "FanDuel",
+    "date": "2026-12-19T01:00Z",
+    "edge": 6.7,
+    "event_id": "401910141",
+    "home": "Milwaukee Bucks",
+    "line": 223.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 230.2,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-19T00:54:50.382495+00:00",
+    "units": null
+  },
   "401937080|v1": {
     "actual": 200.0,
     "away": "San Antonio Spurs",
