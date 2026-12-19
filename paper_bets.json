@@ -1782,6 +1782,7 @@
     "units": -1
   },
   "401910136|v2": {
+    "actual": 273.0,
     "away": "Utah Jazz",
     "book": "FanDuel",
     "date": "2026-12-19T00:30Z",
@@ -1793,12 +1794,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 217.7,
-    "result": "pending",
+    "result": "loss",
     "side": "UNDER",
     "timestamp": "2026-12-18T17:43:32.701632+00:00",
-    "units": null
+    "units": -1
   },
   "401910137|v1": {
+    "actual": 198.0,
     "away": "Orlando Magic",
     "book": "BetOnline.ag",
     "date": "2026-12-19T00:30Z",
@@ -1810,12 +1812,13 @@
     "paper_only": true,
     "price": -105.0,
     "projection": 222.2,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-18T01:00:58.502584+00:00",
-    "units": null
+    "units": -1
   },
   "401910137|v2": {
+    "actual": 198.0,
     "away": "Orlando Magic",
     "book": "BetOnline.ag",
     "date": "2026-12-19T00:30Z",
@@ -1827,12 +1830,13 @@
     "paper_only": true,
     "price": -105.0,
     "projection": 223.1,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-18T01:00:58.502584+00:00",
-    "units": null
+    "units": -1
   },
   "401910141|v2": {
+    "actual": 232.0,
     "away": "Phoenix Suns",
     "book": "FanDuel",
     "date": "2026-12-19T01:00Z",
@@ -1844,9 +1848,60 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 230.2,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-19T00:54:50.382495+00:00",
+    "units": 0.9091
+  },
+  "401910145|v1": {
+    "away": "Portland Trail Blazers",
+    "book": "MyBookie.ag",
+    "date": "2026-12-19T23:00Z",
+    "edge": 6.65,
+    "event_id": "401910145",
+    "home": "Charlotte Hornets",
+    "line": 212.0,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 218.7,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-19T17:08:00.123880+00:00",
+    "units": null
+  },
+  "401910146|v1": {
+    "away": "Orlando Magic",
+    "book": "MyBookie.ag",
+    "date": "2026-12-20T00:00Z",
+    "edge": 5.84,
+    "event_id": "401910146",
+    "home": "Atlanta Hawks",
+    "line": 216.0,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 221.8,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-19T17:08:00.123880+00:00",
+    "units": null
+  },
+  "401910148|v1": {
+    "away": "Los Angeles Lakers",
+    "book": "FanDuel",
+    "date": "2026-12-20T02:00Z",
+    "edge": -5.7,
+    "event_id": "401910148",
+    "home": "Denver Nuggets",
+    "line": 233.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 227.8,
+    "result": "pending",
+    "side": "UNDER",
+    "timestamp": "2026-12-19T17:08:00.123880+00:00",
     "units": null
   },
   "401937080|v1": {
