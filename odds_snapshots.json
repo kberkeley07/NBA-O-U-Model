@@ -11554,5 +11554,29 @@
     "offers": 9,
     "over_price": -110.0,
     "under_price": -110.0
+  },
+  {
+    "away": "Chicago Bulls",
+    "book": "FanDuel",
+    "captured_at": "2026-12-20T00:04:56.153658+00:00",
+    "commence_time": "2026-12-20T01:00Z",
+    "event_id": "401910147",
+    "home": "Dallas Mavericks",
+    "line": 227.5,
+    "offers": 9,
+    "over_price": -105.0,
+    "under_price": -115.0
+  },
+  {
+    "away": "Los Angeles Lakers",
+    "book": "FanDuel",
+    "captured_at": "2026-12-20T00:04:56.153658+00:00",
+    "commence_time": "2026-12-20T02:00Z",
+    "event_id": "401910148",
+    "home": "Denver Nuggets",
+    "line": 232.5,
+    "offers": 9,
+    "over_price": -110.0,
+    "under_price": -110.0
   }
 ]
