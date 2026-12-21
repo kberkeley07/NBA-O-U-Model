@@ -11698,5 +11698,53 @@
     "offers": 9,
     "over_price": -107.0,
     "under_price": -107.0
+  },
+  {
+    "away": "Detroit Pistons",
+    "book": "FanDuel",
+    "captured_at": "2026-12-21T00:45:08.699453+00:00",
+    "commence_time": "2026-12-21T01:00Z",
+    "event_id": "401910156",
+    "home": "Boston Celtics",
+    "line": 214.5,
+    "offers": 9,
+    "over_price": -112.0,
+    "under_price": -108.0
+  },
+  {
+    "away": "Golden State Warriors",
+    "book": "FanDuel",
+    "captured_at": "2026-12-21T00:45:08.699453+00:00",
+    "commence_time": "2026-12-21T01:00Z",
+    "event_id": "401910157",
+    "home": "Milwaukee Bucks",
+    "line": 233.5,
+    "offers": 9,
+    "over_price": -114.0,
+    "under_price": -106.0
+  },
+  {
+    "away": "Indiana Pacers",
+    "book": "LowVig.ag",
+    "captured_at": "2026-12-21T00:45:08.699453+00:00",
+    "commence_time": "2026-12-21T03:00Z",
+    "event_id": "401910158",
+    "home": "Los Angeles Clippers",
+    "line": 225.0,
+    "offers": 9,
+    "over_price": -107.0,
+    "under_price": -107.0
+  },
+  {
+    "away": "Philadelphia 76ers",
+    "book": "MyBookie.ag",
+    "captured_at": "2026-12-21T00:45:08.699453+00:00",
+    "commence_time": "2026-12-22T00:00Z",
+    "event_id": "401910159",
+    "home": "Charlotte Hornets",
+    "line": 210.5,
+    "offers": 3,
+    "over_price": -110.0,
+    "under_price": -110.0
   }
 ]

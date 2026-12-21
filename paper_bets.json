@@ -1908,6 +1908,7 @@
     "units": 0.9091
   },
   "401910151|v2": {
+    "actual": 201.0,
     "away": "Phoenix Suns",
     "book": "LowVig.ag",
     "date": "2026-12-20T21:00Z",
@@ -1919,10 +1920,10 @@
     "paper_only": true,
     "price": -107.0,
     "projection": 227.0,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-20T17:21:14.596758+00:00",
-    "units": null
+    "units": -1
   },
   "401910152|v1": {
     "away": "Utah Jazz",
@@ -1956,6 +1957,40 @@
     "result": "pending",
     "side": "UNDER",
     "timestamp": "2026-12-20T17:21:14.596758+00:00",
+    "units": null
+  },
+  "401910159|v1": {
+    "away": "Philadelphia 76ers",
+    "book": "MyBookie.ag",
+    "date": "2026-12-22T00:00Z",
+    "edge": 7.04,
+    "event_id": "401910159",
+    "home": "Charlotte Hornets",
+    "line": 210.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 217.5,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-21T00:45:08.699453+00:00",
+    "units": null
+  },
+  "401910159|v2": {
+    "away": "Philadelphia 76ers",
+    "book": "MyBookie.ag",
+    "date": "2026-12-22T00:00Z",
+    "edge": 6.2,
+    "event_id": "401910159",
+    "home": "Charlotte Hornets",
+    "line": 210.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 216.7,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-21T00:45:08.699453+00:00",
     "units": null
   },
   "401937080|v1": {
