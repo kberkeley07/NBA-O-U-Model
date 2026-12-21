@@ -1926,6 +1926,7 @@
     "units": -1
   },
   "401910152|v1": {
+    "actual": 234.0,
     "away": "Utah Jazz",
     "book": "BetUS",
     "date": "2026-12-20T23:00Z",
@@ -1937,12 +1938,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 230.0,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-20T17:21:14.596758+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910152|v2": {
+    "actual": 234.0,
     "away": "Utah Jazz",
     "book": "BetUS",
     "date": "2026-12-20T23:00Z",
@@ -1954,10 +1956,10 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 231.3,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-20T17:21:14.596758+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910159|v1": {
     "away": "Philadelphia 76ers",
@@ -1991,6 +1993,57 @@
     "result": "pending",
     "side": "OVER",
     "timestamp": "2026-12-21T00:45:08.699453+00:00",
+    "units": null
+  },
+  "401910160|v2": {
+    "away": "New York Knicks",
+    "book": "FanDuel",
+    "date": "2026-12-22T00:00Z",
+    "edge": 5.6,
+    "event_id": "401910160",
+    "home": "Cleveland Cavaliers",
+    "line": 219.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -105.0,
+    "projection": 225.1,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-21T21:04:59.290624+00:00",
+    "units": null
+  },
+  "401910168|v1": {
+    "away": "Denver Nuggets",
+    "book": "MyBookie.ag",
+    "date": "2026-12-22T03:30Z",
+    "edge": -6.81,
+    "event_id": "401910168",
+    "home": "Los Angeles Clippers",
+    "line": 232.0,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 225.2,
+    "result": "pending",
+    "side": "UNDER",
+    "timestamp": "2026-12-21T21:04:59.290624+00:00",
+    "units": null
+  },
+  "401910168|v2": {
+    "away": "Denver Nuggets",
+    "book": "MyBookie.ag",
+    "date": "2026-12-22T03:30Z",
+    "edge": -6.4,
+    "event_id": "401910168",
+    "home": "Los Angeles Clippers",
+    "line": 232.0,
+    "model": "v2",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 225.6,
+    "result": "pending",
+    "side": "UNDER",
+    "timestamp": "2026-12-21T21:04:59.290624+00:00",
     "units": null
   },
   "401937080|v1": {
