@@ -12394,5 +12394,53 @@
     "offers": 8,
     "over_price": -112.0,
     "under_price": -108.0
+  },
+  {
+    "away": "Miami Heat",
+    "book": "BetRivers",
+    "captured_at": "2026-12-25T18:44:30.432319+00:00",
+    "commence_time": "2026-12-25T19:30Z",
+    "event_id": "401909098",
+    "home": "Boston Celtics",
+    "line": 226.5,
+    "offers": 9,
+    "over_price": -117.0,
+    "under_price": -107.0
+  },
+  {
+    "away": "Philadelphia 76ers",
+    "book": "FanDuel",
+    "captured_at": "2026-12-25T18:44:30.432319+00:00",
+    "commence_time": "2026-12-25T22:00Z",
+    "event_id": "401909099",
+    "home": "Los Angeles Lakers",
+    "line": 219.5,
+    "offers": 9,
+    "over_price": -118.0,
+    "under_price": -104.0
+  },
+  {
+    "away": "Oklahoma City Thunder",
+    "book": "FanDuel",
+    "captured_at": "2026-12-25T18:44:30.432319+00:00",
+    "commence_time": "2026-12-26T01:00Z",
+    "event_id": "401909100",
+    "home": "Minnesota Timberwolves",
+    "line": 223.5,
+    "offers": 9,
+    "over_price": -104.0,
+    "under_price": -118.0
+  },
+  {
+    "away": "Denver Nuggets",
+    "book": "Bovada",
+    "captured_at": "2026-12-25T18:44:30.432319+00:00",
+    "commence_time": "2026-12-26T03:30Z",
+    "event_id": "401909101",
+    "home": "Golden State Warriors",
+    "line": 236.0,
+    "offers": 9,
+    "over_price": -105.0,
+    "under_price": -115.0
   }
 ]

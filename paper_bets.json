@@ -1,4 +1,21 @@
 {
+  "401909099|v1": {
+    "away": "Philadelphia 76ers",
+    "book": "FanDuel",
+    "date": "2026-12-25T22:00Z",
+    "edge": 5.73,
+    "event_id": "401909099",
+    "home": "Los Angeles Lakers",
+    "line": 219.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -118.0,
+    "projection": 225.2,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-25T18:44:30.432319+00:00",
+    "units": null
+  },
   "401909099|v2": {
     "away": "Philadelphia 76ers",
     "book": "FanDuel",
