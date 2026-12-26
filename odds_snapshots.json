@@ -12454,5 +12454,101 @@
     "offers": 9,
     "over_price": -115.0,
     "under_price": -105.0
+  },
+  {
+    "away": "Portland Trail Blazers",
+    "book": "DraftKings",
+    "captured_at": "2026-12-26T17:41:03.722189+00:00",
+    "commence_time": "2026-12-26T18:00Z",
+    "event_id": "401910187",
+    "home": "Washington Wizards",
+    "line": 221.5,
+    "offers": 9,
+    "over_price": -108.0,
+    "under_price": -112.0
+  },
+  {
+    "away": "Charlotte Hornets",
+    "book": "DraftKings",
+    "captured_at": "2026-12-26T17:41:03.722189+00:00",
+    "commence_time": "2026-12-26T20:30Z",
+    "event_id": "401910188",
+    "home": "Atlanta Hawks",
+    "line": 211.5,
+    "offers": 9,
+    "over_price": -107.0,
+    "under_price": -113.0
+  },
+  {
+    "away": "Indiana Pacers",
+    "book": "BetOnline.ag",
+    "captured_at": "2026-12-26T17:41:03.722189+00:00",
+    "commence_time": "2026-12-26T22:00Z",
+    "event_id": "401910189",
+    "home": "Utah Jazz",
+    "line": 233.0,
+    "offers": 9,
+    "over_price": -110.0,
+    "under_price": -110.0
+  },
+  {
+    "away": "New Orleans Pelicans",
+    "book": "DraftKings",
+    "captured_at": "2026-12-26T17:41:03.722189+00:00",
+    "commence_time": "2026-12-26T23:00Z",
+    "event_id": "401910190",
+    "home": "Brooklyn Nets",
+    "line": 225.5,
+    "offers": 9,
+    "over_price": -108.0,
+    "under_price": -112.0
+  },
+  {
+    "away": "Toronto Raptors",
+    "book": "DraftKings",
+    "captured_at": "2026-12-26T17:41:03.722189+00:00",
+    "commence_time": "2026-12-27T00:00Z",
+    "event_id": "401910191",
+    "home": "Orlando Magic",
+    "line": 215.5,
+    "offers": 9,
+    "over_price": -113.0,
+    "under_price": -107.0
+  },
+  {
+    "away": "Detroit Pistons",
+    "book": "LowVig.ag",
+    "captured_at": "2026-12-26T17:41:03.722189+00:00",
+    "commence_time": "2026-12-27T01:00Z",
+    "event_id": "401910192",
+    "home": "Chicago Bulls",
+    "line": 224.0,
+    "offers": 9,
+    "over_price": -102.0,
+    "under_price": -113.0
+  },
+  {
+    "away": "Phoenix Suns",
+    "book": "DraftKings",
+    "captured_at": "2026-12-26T17:41:03.722189+00:00",
+    "commence_time": "2026-12-27T01:00Z",
+    "event_id": "401910193",
+    "home": "Dallas Mavericks",
+    "line": 221.5,
+    "offers": 9,
+    "over_price": -108.0,
+    "under_price": -112.0
+  },
+  {
+    "away": "Memphis Grizzlies",
+    "book": "DraftKings",
+    "captured_at": "2026-12-26T17:41:03.722189+00:00",
+    "commence_time": "2026-12-27T03:30Z",
+    "event_id": "401910194",
+    "home": "Los Angeles Clippers",
+    "line": 220.5,
+    "offers": 9,
+    "over_price": -110.0,
+    "under_price": -110.0
   }
 ]
