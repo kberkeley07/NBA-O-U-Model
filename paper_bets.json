@@ -1,5 +1,6 @@
 {
   "401909099|v1": {
+    "actual": 230.0,
     "away": "Philadelphia 76ers",
     "book": "FanDuel",
     "date": "2026-12-25T22:00Z",
@@ -11,12 +12,13 @@
     "paper_only": true,
     "price": -118.0,
     "projection": 225.2,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-25T18:44:30.432319+00:00",
-    "units": null
+    "units": 0.8475
   },
   "401909099|v2": {
+    "actual": 230.0,
     "away": "Philadelphia 76ers",
     "book": "FanDuel",
     "date": "2026-12-25T22:00Z",
@@ -28,10 +30,10 @@
     "paper_only": true,
     "price": -114.0,
     "projection": 226.1,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-25T01:54:07.334970+00:00",
-    "units": null
+    "units": 0.8772
   },
   "401909101|v1": {
     "away": "Denver Nuggets",

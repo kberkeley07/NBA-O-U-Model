@@ -12442,5 +12442,17 @@
     "offers": 9,
     "over_price": -105.0,
     "under_price": -115.0
+  },
+  {
+    "away": "Denver Nuggets",
+    "book": "FanDuel",
+    "captured_at": "2026-12-26T01:49:10.253663+00:00",
+    "commence_time": "2026-12-26T03:30Z",
+    "event_id": "401909101",
+    "home": "Golden State Warriors",
+    "line": 235.5,
+    "offers": 9,
+    "over_price": -115.0,
+    "under_price": -105.0
   }
 ]

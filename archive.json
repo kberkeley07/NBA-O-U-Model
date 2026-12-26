@@ -233,6 +233,84 @@
     "period": 4,
     "status": "final"
   },
+  "401909097": {
+    "away": "San Antonio Spurs",
+    "away_box": {
+      "fga": 83.0,
+      "fta": 33.0,
+      "orb": 12.0,
+      "poss": 99.52,
+      "tov": 14.0
+    },
+    "away_score": 93.0,
+    "away_team_id": "24",
+    "date": "2026-12-25T17:00Z",
+    "home": "New York Knicks",
+    "home_box": {
+      "fga": 85.0,
+      "fta": 17.0,
+      "orb": 11.0,
+      "poss": 95.48,
+      "tov": 14.0
+    },
+    "home_score": 91.0,
+    "home_team_id": "18",
+    "id": "401909097",
+    "period": 4,
+    "status": "final"
+  },
+  "401909098": {
+    "away": "Miami Heat",
+    "away_box": {
+      "fga": 82.0,
+      "fta": 22.0,
+      "orb": 9.0,
+      "poss": 101.68,
+      "tov": 19.0
+    },
+    "away_score": 85.0,
+    "away_team_id": "14",
+    "date": "2026-12-25T19:30Z",
+    "home": "Boston Celtics",
+    "home_box": {
+      "fga": 94.0,
+      "fta": 17.0,
+      "orb": 14.0,
+      "poss": 99.48,
+      "tov": 12.0
+    },
+    "home_score": 131.0,
+    "home_team_id": "2",
+    "id": "401909098",
+    "period": 4,
+    "status": "final"
+  },
+  "401909099": {
+    "away": "Philadelphia 76ers",
+    "away_box": {
+      "fga": 91.0,
+      "fta": 28.0,
+      "orb": 14.0,
+      "poss": 101.32,
+      "tov": 12.0
+    },
+    "away_score": 126.0,
+    "away_team_id": "20",
+    "date": "2026-12-25T22:00Z",
+    "home": "Los Angeles Lakers",
+    "home_box": {
+      "fga": 87.0,
+      "fta": 30.0,
+      "orb": 21.0,
+      "poss": 97.2,
+      "tov": 18.0
+    },
+    "home_score": 104.0,
+    "home_team_id": "13",
+    "id": "401909099",
+    "period": 4,
+    "status": "final"
+  },
   "401909277": {
     "away": "Charlotte Hornets",
     "away_box": {
