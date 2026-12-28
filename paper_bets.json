@@ -2502,6 +2502,7 @@
     "units": -1
   },
   "401910203|v1": {
+    "actual": 227.0,
     "away": "Indiana Pacers",
     "book": "LowVig.ag",
     "date": "2026-12-28T01:00Z",
@@ -2513,12 +2514,13 @@
     "paper_only": true,
     "price": -107.0,
     "projection": 226.0,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-27T18:04:58.986398+00:00",
-    "units": null
+    "units": 0.9346
   },
   "401910203|v2": {
+    "actual": 227.0,
     "away": "Indiana Pacers",
     "book": "LowVig.ag",
     "date": "2026-12-28T01:00Z",
@@ -2530,12 +2532,13 @@
     "paper_only": true,
     "price": -107.0,
     "projection": 226.5,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-27T18:04:58.986398+00:00",
-    "units": null
+    "units": 0.9346
   },
   "401910204|v2": {
+    "actual": 209.0,
     "away": "Minnesota Timberwolves",
     "book": "BetOnline.ag",
     "date": "2026-12-28T01:30Z",
@@ -2547,12 +2550,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 224.0,
-    "result": "pending",
+    "result": "win",
     "side": "UNDER",
     "timestamp": "2026-12-27T18:04:58.986398+00:00",
-    "units": null
+    "units": 0.9091
   },
   "401910206|v2": {
+    "actual": 208.0,
     "away": "Memphis Grizzlies",
     "book": "DraftKings",
     "date": "2026-12-28T02:00Z",
@@ -2564,9 +2568,60 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 227.0,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-27T18:04:58.986398+00:00",
+    "units": -1
+  },
+  "401910209|v1": {
+    "away": "Golden State Warriors",
+    "book": "FanDuel",
+    "date": "2026-12-29T02:00Z",
+    "edge": 5.82,
+    "event_id": "401910209",
+    "home": "Phoenix Suns",
+    "line": 219.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 225.3,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-28T22:30:29.402442+00:00",
+    "units": null
+  },
+  "401910209|v2": {
+    "away": "Golden State Warriors",
+    "book": "FanDuel",
+    "date": "2026-12-29T02:00Z",
+    "edge": 7.2,
+    "event_id": "401910209",
+    "home": "Phoenix Suns",
+    "line": 219.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 226.7,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-28T22:30:29.402442+00:00",
+    "units": null
+  },
+  "401910210|v2": {
+    "away": "Minnesota Timberwolves",
+    "book": "FanDuel",
+    "date": "2026-12-29T03:30Z",
+    "edge": -6.2,
+    "event_id": "401910210",
+    "home": "Denver Nuggets",
+    "line": 229.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -105.0,
+    "projection": 223.3,
+    "result": "pending",
+    "side": "UNDER",
+    "timestamp": "2026-12-28T22:30:29.402442+00:00",
     "units": null
   },
   "401937080|v1": {
