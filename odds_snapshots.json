@@ -12850,5 +12850,113 @@
     "offers": 4,
     "over_price": -110.0,
     "under_price": -110.0
+  },
+  {
+    "away": "Chicago Bulls",
+    "book": "FanDuel",
+    "captured_at": "2026-12-29T04:01:35.193503+00:00",
+    "commence_time": "2026-12-30T00:00Z",
+    "event_id": "401910211",
+    "home": "Atlanta Hawks",
+    "line": 231.5,
+    "offers": 8,
+    "over_price": -115.0,
+    "under_price": -105.0
+  },
+  {
+    "away": "Orlando Magic",
+    "book": "FanDuel",
+    "captured_at": "2026-12-29T04:01:35.193503+00:00",
+    "commence_time": "2026-12-30T00:00Z",
+    "event_id": "401910212",
+    "home": "Charlotte Hornets",
+    "line": 206.5,
+    "offers": 8,
+    "over_price": -110.0,
+    "under_price": -110.0
+  },
+  {
+    "away": "Los Angeles Clippers",
+    "book": "FanDuel",
+    "captured_at": "2026-12-29T04:01:35.193503+00:00",
+    "commence_time": "2026-12-30T00:00Z",
+    "event_id": "401910213",
+    "home": "Indiana Pacers",
+    "line": 224.5,
+    "offers": 8,
+    "over_price": -110.0,
+    "under_price": -110.0
+  },
+  {
+    "away": "Miami Heat",
+    "book": "BetOnline.ag",
+    "captured_at": "2026-12-29T04:01:35.193503+00:00",
+    "commence_time": "2026-12-30T01:00Z",
+    "event_id": "401910214",
+    "home": "Dallas Mavericks",
+    "line": 231.5,
+    "offers": 8,
+    "over_price": -118.0,
+    "under_price": -102.0
+  },
+  {
+    "away": "San Antonio Spurs",
+    "book": "FanDuel",
+    "captured_at": "2026-12-29T04:01:35.193503+00:00",
+    "commence_time": "2026-12-30T01:00Z",
+    "event_id": "401910215",
+    "home": "Memphis Grizzlies",
+    "line": 217.5,
+    "offers": 8,
+    "over_price": -110.0,
+    "under_price": -110.0
+  },
+  {
+    "away": "Milwaukee Bucks",
+    "book": "FanDuel",
+    "captured_at": "2026-12-29T04:01:35.193503+00:00",
+    "commence_time": "2026-12-30T01:00Z",
+    "event_id": "401910216",
+    "home": "Oklahoma City Thunder",
+    "line": 224.5,
+    "offers": 8,
+    "over_price": -110.0,
+    "under_price": -110.0
+  },
+  {
+    "away": "Brooklyn Nets",
+    "book": "FanDuel",
+    "captured_at": "2026-12-29T04:01:35.193503+00:00",
+    "commence_time": "2026-12-30T03:00Z",
+    "event_id": "401910217",
+    "home": "Portland Trail Blazers",
+    "line": 222.5,
+    "offers": 8,
+    "over_price": -106.0,
+    "under_price": -114.0
+  },
+  {
+    "away": "Philadelphia 76ers",
+    "book": "LowVig.ag",
+    "captured_at": "2026-12-29T04:01:35.193503+00:00",
+    "commence_time": "2026-12-30T03:00Z",
+    "event_id": "401910218",
+    "home": "Sacramento Kings",
+    "line": 227.5,
+    "offers": 4,
+    "over_price": -107.0,
+    "under_price": -107.0
+  },
+  {
+    "away": "Houston Rockets",
+    "book": "FanDuel",
+    "captured_at": "2026-12-29T04:01:35.193503+00:00",
+    "commence_time": "2026-12-30T03:30Z",
+    "event_id": "401910219",
+    "home": "Los Angeles Lakers",
+    "line": 225.5,
+    "offers": 8,
+    "over_price": -105.0,
+    "under_price": -115.0
   }
 ]
