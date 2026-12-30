@@ -2628,6 +2628,7 @@
     "units": 0.9524
   },
   "401910212|v1": {
+    "actual": 181.0,
     "away": "Orlando Magic",
     "book": "FanDuel",
     "date": "2026-12-30T00:00Z",
@@ -2639,12 +2640,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 215.1,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-29T04:01:35.193503+00:00",
-    "units": null
+    "units": -1
   },
   "401910212|v2": {
+    "actual": 181.0,
     "away": "Orlando Magic",
     "book": "FanDuel",
     "date": "2026-12-30T00:00Z",
@@ -2656,9 +2658,26 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 214.1,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-29T04:01:35.193503+00:00",
+    "units": -1
+  },
+  "401910225|v2": {
+    "away": "Houston Rockets",
+    "book": "Bovada",
+    "date": "2026-12-31T03:00Z",
+    "edge": 6.2,
+    "event_id": "401910225",
+    "home": "Golden State Warriors",
+    "line": 222.0,
+    "model": "v2",
+    "paper_only": true,
+    "price": -115.0,
+    "projection": 228.2,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-30T19:34:59.122241+00:00",
     "units": null
   },
   "401937080|v1": {
