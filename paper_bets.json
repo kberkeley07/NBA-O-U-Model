@@ -2664,6 +2664,7 @@
     "units": -1
   },
   "401910225|v1": {
+    "actual": 211.0,
     "away": "Houston Rockets",
     "book": "Bovada",
     "date": "2026-12-31T03:00Z",
@@ -2675,12 +2676,13 @@
     "paper_only": true,
     "price": -110.0,
     "projection": 226.3,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-31T01:58:59.233645+00:00",
-    "units": null
+    "units": -1
   },
   "401910225|v2": {
+    "actual": 211.0,
     "away": "Houston Rockets",
     "book": "Bovada",
     "date": "2026-12-31T03:00Z",
@@ -2692,10 +2694,10 @@
     "paper_only": true,
     "price": -115.0,
     "projection": 228.2,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-30T19:34:59.122241+00:00",
-    "units": null
+    "units": -1
   },
   "401910226|v1": {
     "away": "San Antonio Spurs",
@@ -2763,6 +2765,57 @@
     "result": "pending",
     "side": "UNDER",
     "timestamp": "2026-12-31T01:58:59.233645+00:00",
+    "units": null
+  },
+  "401910233|v2": {
+    "away": "Miami Heat",
+    "book": "LowVig.ag",
+    "date": "2027-01-01T01:00Z",
+    "edge": 6.0,
+    "event_id": "401910233",
+    "home": "Oklahoma City Thunder",
+    "line": 225.5,
+    "model": "v2",
+    "paper_only": true,
+    "price": -107.0,
+    "projection": 231.5,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-31T19:53:05.212870+00:00",
+    "units": null
+  },
+  "401910234|v1": {
+    "away": "New York Knicks",
+    "book": "LowVig.ag",
+    "date": "2027-01-01T02:00Z",
+    "edge": 6.19,
+    "event_id": "401910234",
+    "home": "Phoenix Suns",
+    "line": 214.0,
+    "model": "v1",
+    "paper_only": true,
+    "price": -105.0,
+    "projection": 220.2,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-31T19:53:05.212870+00:00",
+    "units": null
+  },
+  "401910234|v2": {
+    "away": "New York Knicks",
+    "book": "LowVig.ag",
+    "date": "2027-01-01T02:00Z",
+    "edge": 6.5,
+    "event_id": "401910234",
+    "home": "Phoenix Suns",
+    "line": 214.0,
+    "model": "v2",
+    "paper_only": true,
+    "price": -105.0,
+    "projection": 220.5,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2026-12-31T19:53:05.212870+00:00",
     "units": null
   },
   "401937080|v1": {
