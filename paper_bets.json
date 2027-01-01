@@ -2772,6 +2772,7 @@
     "units": -1
   },
   "401910233|v2": {
+    "actual": 223.0,
     "away": "Miami Heat",
     "book": "LowVig.ag",
     "date": "2027-01-01T01:00Z",
@@ -2783,12 +2784,13 @@
     "paper_only": true,
     "price": -107.0,
     "projection": 231.5,
-    "result": "pending",
+    "result": "loss",
     "side": "OVER",
     "timestamp": "2026-12-31T19:53:05.212870+00:00",
-    "units": null
+    "units": -1
   },
   "401910234|v1": {
+    "actual": 223.0,
     "away": "New York Knicks",
     "book": "LowVig.ag",
     "date": "2027-01-01T02:00Z",
@@ -2800,12 +2802,13 @@
     "paper_only": true,
     "price": -105.0,
     "projection": 220.2,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-31T19:53:05.212870+00:00",
-    "units": null
+    "units": 0.9524
   },
   "401910234|v2": {
+    "actual": 223.0,
     "away": "New York Knicks",
     "book": "LowVig.ag",
     "date": "2027-01-01T02:00Z",
@@ -2817,9 +2820,60 @@
     "paper_only": true,
     "price": -105.0,
     "projection": 220.5,
-    "result": "pending",
+    "result": "win",
     "side": "OVER",
     "timestamp": "2026-12-31T19:53:05.212870+00:00",
+    "units": 0.9524
+  },
+  "401910237|v1": {
+    "away": "Los Angeles Clippers",
+    "book": "BetOnline.ag",
+    "date": "2027-01-02T00:30Z",
+    "edge": 6.04,
+    "event_id": "401910237",
+    "home": "Toronto Raptors",
+    "line": 218.0,
+    "model": "v1",
+    "paper_only": true,
+    "price": -108.0,
+    "projection": 224.0,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2027-01-01T19:54:19.222841+00:00",
+    "units": null
+  },
+  "401910237|v2": {
+    "away": "Los Angeles Clippers",
+    "book": "BetOnline.ag",
+    "date": "2027-01-02T00:30Z",
+    "edge": 6.1,
+    "event_id": "401910237",
+    "home": "Toronto Raptors",
+    "line": 218.0,
+    "model": "v2",
+    "paper_only": true,
+    "price": -108.0,
+    "projection": 224.1,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2027-01-01T19:54:19.222841+00:00",
+    "units": null
+  },
+  "401910239|v1": {
+    "away": "Dallas Mavericks",
+    "book": "FanDuel",
+    "date": "2027-01-02T01:30Z",
+    "edge": 6.26,
+    "event_id": "401910239",
+    "home": "Houston Rockets",
+    "line": 219.5,
+    "model": "v1",
+    "paper_only": true,
+    "price": -110.0,
+    "projection": 225.8,
+    "result": "pending",
+    "side": "OVER",
+    "timestamp": "2027-01-01T19:54:19.222841+00:00",
     "units": null
   },
   "401910239|v2": {
