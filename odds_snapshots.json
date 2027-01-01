@@ -13438,5 +13438,41 @@
     "offers": 9,
     "over_price": -105.0,
     "under_price": -109.0
+  },
+  {
+    "away": "Philadelphia 76ers",
+    "book": "MyBookie.ag",
+    "captured_at": "2027-01-01T02:12:06.374287+00:00",
+    "commence_time": "2027-01-02T01:00Z",
+    "event_id": "401910238",
+    "home": "Milwaukee Bucks",
+    "line": 225.0,
+    "offers": 3,
+    "over_price": -110.0,
+    "under_price": -110.0
+  },
+  {
+    "away": "Dallas Mavericks",
+    "book": "FanDuel",
+    "captured_at": "2027-01-01T02:12:06.374287+00:00",
+    "commence_time": "2027-01-02T01:30Z",
+    "event_id": "401910239",
+    "home": "Houston Rockets",
+    "line": 220.5,
+    "offers": 7,
+    "over_price": -110.0,
+    "under_price": -110.0
+  },
+  {
+    "away": "Boston Celtics",
+    "book": "LowVig.ag",
+    "captured_at": "2027-01-01T02:12:06.374287+00:00",
+    "commence_time": "2027-01-02T02:30Z",
+    "event_id": "401910240",
+    "home": "Utah Jazz",
+    "line": 224.0,
+    "offers": 6,
+    "over_price": -107.0,
+    "under_price": -107.0
   }
 ]

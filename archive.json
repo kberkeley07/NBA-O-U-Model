@@ -12245,6 +12245,162 @@
     "period": 4,
     "status": "final"
   },
+  "401910226": {
+    "away": "San Antonio Spurs",
+    "away_box": {
+      "fga": 81.0,
+      "fta": 25.0,
+      "orb": 9.0,
+      "poss": 92.0,
+      "tov": 9.0
+    },
+    "away_score": 115.0,
+    "away_team_id": "24",
+    "date": "2026-12-31T18:00Z",
+    "home": "Charlotte Hornets",
+    "home_box": {
+      "fga": 78.0,
+      "fta": 18.0,
+      "orb": 8.0,
+      "poss": 89.92,
+      "tov": 12.0
+    },
+    "home_score": 93.0,
+    "home_team_id": "30",
+    "id": "401910226",
+    "period": 4,
+    "status": "final"
+  },
+  "401910227": {
+    "away": "Milwaukee Bucks",
+    "away_box": {
+      "fga": 91.0,
+      "fta": 15.0,
+      "orb": 9.0,
+      "poss": 101.6,
+      "tov": 13.0
+    },
+    "away_score": 111.0,
+    "away_team_id": "15",
+    "date": "2026-12-31T20:00Z",
+    "home": "Atlanta Hawks",
+    "home_box": {
+      "fga": 100.0,
+      "fta": 13.0,
+      "orb": 14.0,
+      "poss": 99.72,
+      "tov": 8.0
+    },
+    "home_score": 128.0,
+    "home_team_id": "1",
+    "id": "401910227",
+    "period": 4,
+    "status": "final"
+  },
+  "401910228": {
+    "away": "Los Angeles Clippers",
+    "away_box": {
+      "fga": 87.0,
+      "fta": 27.0,
+      "orb": 9.0,
+      "poss": 102.88,
+      "tov": 13.0
+    },
+    "away_score": 123.0,
+    "away_team_id": "12",
+    "date": "2026-12-31T20:00Z",
+    "home": "Cleveland Cavaliers",
+    "home_box": {
+      "fga": 89.0,
+      "fta": 24.0,
+      "orb": 9.0,
+      "poss": 100.56,
+      "tov": 10.0
+    },
+    "home_score": 135.0,
+    "home_team_id": "5",
+    "id": "401910228",
+    "period": 4,
+    "status": "final"
+  },
+  "401910229": {
+    "away": "Orlando Magic",
+    "away_box": {
+      "fga": 88.0,
+      "fta": 22.0,
+      "orb": 8.0,
+      "poss": 100.68,
+      "tov": 11.0
+    },
+    "away_score": 135.0,
+    "away_team_id": "19",
+    "date": "2026-12-31T20:00Z",
+    "home": "Indiana Pacers",
+    "home_box": {
+      "fga": 85.0,
+      "fta": 23.0,
+      "orb": 8.0,
+      "poss": 102.12,
+      "tov": 15.0
+    },
+    "home_score": 110.0,
+    "home_team_id": "11",
+    "id": "401910229",
+    "period": 4,
+    "status": "final"
+  },
+  "401910230": {
+    "away": "Denver Nuggets",
+    "away_box": {
+      "fga": 84.0,
+      "fta": 33.0,
+      "orb": 8.0,
+      "poss": 102.52,
+      "tov": 12.0
+    },
+    "away_score": 123.0,
+    "away_team_id": "7",
+    "date": "2026-12-31T21:00Z",
+    "home": "Minnesota Timberwolves",
+    "home_box": {
+      "fga": 101.0,
+      "fta": 24.0,
+      "orb": 19.0,
+      "poss": 109.56,
+      "tov": 17.0
+    },
+    "home_score": 114.0,
+    "home_team_id": "16",
+    "id": "401910230",
+    "period": 4,
+    "status": "final"
+  },
+  "401910231": {
+    "away": "Brooklyn Nets",
+    "away_box": {
+      "fga": 94.0,
+      "fta": 20.0,
+      "orb": 8.0,
+      "poss": 101.8,
+      "tov": 7.0
+    },
+    "away_score": 129.0,
+    "away_team_id": "17",
+    "date": "2026-12-31T23:00Z",
+    "home": "Sacramento Kings",
+    "home_box": {
+      "fga": 89.0,
+      "fta": 18.0,
+      "orb": 15.0,
+      "poss": 97.92,
+      "tov": 16.0
+    },
+    "home_score": 105.0,
+    "home_team_id": "23",
+    "id": "401910231",
+    "period": 4,
+    "status": "final"
+  },
   "401937079": {
     "away": "Boston Celtics",
     "away_box": {
