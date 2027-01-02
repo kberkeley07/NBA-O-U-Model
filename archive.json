@@ -12479,6 +12479,32 @@
     "period": 4,
     "status": "final"
   },
+  "401910235": {
+    "away": "San Antonio Spurs",
+    "away_box": {
+      "fga": 84.0,
+      "fta": 27.0,
+      "orb": 11.0,
+      "poss": 95.88,
+      "tov": 11.0
+    },
+    "away_score": 120.0,
+    "away_team_id": "24",
+    "date": "2027-01-01T22:00Z",
+    "home": "Washington Wizards",
+    "home_box": {
+      "fga": 83.0,
+      "fta": 22.0,
+      "orb": 10.0,
+      "poss": 95.68,
+      "tov": 13.0
+    },
+    "home_score": 101.0,
+    "home_team_id": "27",
+    "id": "401910235",
+    "period": 4,
+    "status": "final"
+  },
   "401937079": {
     "away": "Boston Celtics",
     "away_box": {
